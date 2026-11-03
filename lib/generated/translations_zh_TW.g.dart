@@ -53,6 +53,7 @@ class TranslationsZhTw extends Translations with BaseTranslations<AppLocale, Tra
 	@override late final _Translations$exam$zh_TW exam = _Translations$exam$zh_TW._(_root);
 	@override late final _Translations$experiment$zh_TW experiment = _Translations$experiment$zh_TW._(_root);
 	@override late final _Translations$experimentController$zh_TW experimentController = _Translations$experimentController$zh_TW._(_root);
+	@override late final _Translations$guessBook$zh_TW guessBook = _Translations$guessBook$zh_TW._(_root);
 	@override late final _Translations$homepage$zh_TW homepage = _Translations$homepage$zh_TW._(_root);
 	@override late final _Translations$library$zh_TW library = _Translations$library$zh_TW._(_root);
 	@override late final _Translations$libraryCard$zh_TW libraryCard = _Translations$libraryCard$zh_TW._(_root);
@@ -481,6 +482,32 @@ class _Translations$experimentController$zh_TW extends Translations$experimentCo
 	@override String get loginFailed => '登錄失敗';
 }
 
+// Path: guessBook
+class _Translations$guessBook$zh_TW extends Translations$guessBook$zh {
+	_Translations$guessBook$zh_TW._(TranslationsZhTw root) : this._root = root, super.internal(root);
+
+	final TranslationsZhTw _root; // ignore: unused_field
+
+	// Translations
+	@override String get title => 'Emoji 猜書名';
+	@override String get entryDescription => '看表情，猜猜是哪本書';
+	@override String get empty => '題庫暫時為空';
+	@override String get question => '這些表情說的是哪本書？';
+	@override String get instruction => '從下面的選項中選出答案';
+	@override String get correct => '答對了！';
+	@override String answer({required Object answer}) => '正確答案：${answer}';
+	@override String get next => '下一題';
+	@override String get reveal => '查看答案';
+	@override String get choiceMode => '選擇題';
+	@override String get inputMode => '輸入題';
+	@override String get inputInstruction => '輸入你猜的書名';
+	@override String get inputLabel => '書名';
+	@override String get submit => '提交答案';
+	@override String get originalClue => '原題';
+	@override String get randomClue => '隨機表情';
+	@override String get randomClueFallback => '這道題無法完整生成隨機表情，已使用原題。';
+}
+
 // Path: homepage
 class _Translations$homepage$zh_TW extends Translations$homepage$zh {
 	_Translations$homepage$zh_TW._(TranslationsZhTw root) : this._root = root, super.internal(root);
@@ -508,6 +535,7 @@ class _Translations$homepage$zh_TW extends Translations$homepage$zh {
 	@override String get homepage => '校園信息';
 	@override String get ruisi => '睿思論壇';
 	@override String get club => '社團推薦';
+	@override String get relax => '放鬆一下';
 	@override String get dashboard => '豬圖鑑賞';
 	@override String get planet => '博客星球';
 	@override String get setting => '設置';
@@ -831,6 +859,9 @@ class _Translations$setting$zh_TW extends Translations$setting$zh {
 	@override String get scanAirconQr => '掃描空調二維碼';
 	@override String get pickAirconQrImage => '從相冊選擇二維碼圖片';
 	@override String get airconCameraUnavailable => '當前平臺不支持相機掃碼，請選擇二維碼圖片或手動輸入 IMEI';
+	@override String get airconScanHint => '輕點畫面可以對焦；空調離得遠、放大後仍然模糊時，請用系統相機拍照識別';
+	@override String get airconTakePhoto => '用系統相機拍照識別';
+	@override String airconCameraError({required Object error}) => '無法打開相機：${error}';
 	@override String get notificationSetting => '通知設置';
 	@override String get courseReminderSetting => '課前通知設置';
 	@override String get courseReminderDescription => '設置課前提醒通知';
@@ -2905,6 +2936,23 @@ extension on TranslationsZhTw {
 			'experiment.scoreHint3' => '目前識別庫數據不全，請您務必核對一下。',
 			'experimentController.noPassword' => '沒有物理實驗密碼，請到設置中進行設置',
 			'experimentController.loginFailed' => '登錄失敗',
+			'guessBook.title' => 'Emoji 猜書名',
+			'guessBook.entryDescription' => '看表情，猜猜是哪本書',
+			'guessBook.empty' => '題庫暫時為空',
+			'guessBook.question' => '這些表情說的是哪本書？',
+			'guessBook.instruction' => '從下面的選項中選出答案',
+			'guessBook.correct' => '答對了！',
+			'guessBook.answer' => ({required Object answer}) => '正確答案：${answer}',
+			'guessBook.next' => '下一題',
+			'guessBook.reveal' => '查看答案',
+			'guessBook.choiceMode' => '選擇題',
+			'guessBook.inputMode' => '輸入題',
+			'guessBook.inputInstruction' => '輸入你猜的書名',
+			'guessBook.inputLabel' => '書名',
+			'guessBook.submit' => '提交答案',
+			'guessBook.originalClue' => '原題',
+			'guessBook.randomClue' => '隨機表情',
+			'guessBook.randomClueFallback' => '這道題無法完整生成隨機表情，已使用原題。',
 			'homepage.title' => '校園信息查詢',
 			'homepage.loading' => '正在加載',
 			'homepage.loaded' => '加載成功',
@@ -2925,6 +2973,7 @@ extension on TranslationsZhTw {
 			'homepage.homepage' => '校園信息',
 			'homepage.ruisi' => '睿思論壇',
 			'homepage.club' => '社團推薦',
+			'homepage.relax' => '放鬆一下',
 			'homepage.dashboard' => '豬圖鑑賞',
 			'homepage.planet' => '博客星球',
 			'homepage.setting' => '設置',
@@ -2959,6 +3008,8 @@ extension on TranslationsZhTw {
 			'homepage.classTableCard.errorInfoText' => '遇到錯誤',
 			'homepage.classTableCard.fetchingInfoText' => '正在加載',
 			'homepage.classTableCard.noArrangementInfoText' => '暫無日程',
+			_ => null,
+		} ?? switch (path) {
 			'homepage.classTableCard.scheduleFetchingMessage' => '日程正在加載，請稍後查看',
 			'homepage.classTableCard.scheduleErrorMessage' => '日程加載失敗，請稍後重試',
 			'homepage.classTableCard.scheduleFetchingInfoText' => '正在加載日程',
@@ -2977,8 +3028,6 @@ extension on TranslationsZhTw {
 			'homepage.classTableCard.seat' => ({required Object seatnum}) => '座位號${seatnum}',
 			'homepage.electricityCard.title' => '水電信息',
 			'homepage.electricityCard.currentElectricity' => ({required Object amount}) => '餘額 ${amount} 度',
-			_ => null,
-		} ?? switch (path) {
 			'homepage.electricityCard.cacheNotice' => ({required Object date}) => '最後一次讀表：${date}',
 			'homepage.libraryCard.title' => '圖書借閱',
 			'homepage.libraryCard.currentBorrow' => ({required Object count}) => '借書 ${count} 本',
@@ -3384,6 +3433,9 @@ extension on TranslationsZhTw {
 			'setting.scanAirconQr' => '掃描空調二維碼',
 			'setting.pickAirconQrImage' => '從相冊選擇二維碼圖片',
 			'setting.airconCameraUnavailable' => '當前平臺不支持相機掃碼，請選擇二維碼圖片或手動輸入 IMEI',
+			'setting.airconScanHint' => '輕點畫面可以對焦；空調離得遠、放大後仍然模糊時，請用系統相機拍照識別',
+			'setting.airconTakePhoto' => '用系統相機拍照識別',
+			'setting.airconCameraError' => ({required Object error}) => '無法打開相機：${error}',
 			'setting.notificationSetting' => '通知設置',
 			'setting.courseReminderSetting' => '課前通知設置',
 			'setting.courseReminderDescription' => '設置課前提醒通知',
@@ -3470,6 +3522,8 @@ extension on TranslationsZhTw {
 			'setting.changeColorDialog.kDefault' => '默認顏色',
 			'setting.changeColorDialog.blue' => '聰明藍',
 			'setting.changeColorDialog.deepPurple' => '基佬紫',
+			_ => null,
+		} ?? switch (path) {
 			'setting.changeColorDialog.green' => '春風綠',
 			'setting.changeColorDialog.orange' => '明日香橙',
 			'setting.changeColorDialog.pink' => '櫻花粉',
@@ -3491,8 +3545,6 @@ extension on TranslationsZhTw {
 			'setting.changeElectricityAccount.pleaseInput' => ({required Object unit_or_zone_code}) => '請輸入${unit_or_zone_code}',
 			'setting.changeElectricityAccount.successfulFetch' => ({required Object account_number}) => '賬號獲取成功：${account_number}',
 			'setting.changeElectricityAccount.failedFetch' => ({required Object e}) => '獲取失敗：${e}',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeElectricityAccount.accountSaved' => ({required Object account_number}) => '賬號已保存：${account_number}',
 			'setting.changeElectricityAccount.unknownCodingPattern' => '該樓號編碼規則未知',
 			'setting.changeElectricityAccount.selectBuilding' => '選擇樓棟',

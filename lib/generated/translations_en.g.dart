@@ -53,6 +53,7 @@ class TranslationsEn extends Translations with BaseTranslations<AppLocale, Trans
 	@override late final _Translations$exam$en exam = _Translations$exam$en._(_root);
 	@override late final _Translations$experiment$en experiment = _Translations$experiment$en._(_root);
 	@override late final _Translations$experimentController$en experimentController = _Translations$experimentController$en._(_root);
+	@override late final _Translations$guessBook$en guessBook = _Translations$guessBook$en._(_root);
 	@override late final _Translations$homepage$en homepage = _Translations$homepage$en._(_root);
 	@override late final _Translations$library$en library = _Translations$library$en._(_root);
 	@override late final _Translations$libraryCard$en libraryCard = _Translations$libraryCard$en._(_root);
@@ -481,6 +482,32 @@ class _Translations$experimentController$en extends Translations$experimentContr
 	@override String get loginFailed => 'Login failed';
 }
 
+// Path: guessBook
+class _Translations$guessBook$en extends Translations$guessBook$zh {
+	_Translations$guessBook$en._(TranslationsEn root) : this._root = root, super.internal(root);
+
+	final TranslationsEn _root; // ignore: unused_field
+
+	// Translations
+	@override String get title => 'Emoji Book Quiz';
+	@override String get entryDescription => 'Guess the book from the emoji';
+	@override String get empty => 'There are no questions yet.';
+	@override String get question => 'Which book do these emoji represent?';
+	@override String get instruction => 'Choose an answer below.';
+	@override String get correct => 'Correct!';
+	@override String answer({required Object answer}) => 'Correct answer: ${answer}';
+	@override String get next => 'Next question';
+	@override String get reveal => 'Show answer';
+	@override String get choiceMode => 'Multiple choice';
+	@override String get inputMode => 'Type answer';
+	@override String get inputInstruction => 'Enter the book title.';
+	@override String get inputLabel => 'Book title';
+	@override String get submit => 'Submit answer';
+	@override String get originalClue => 'Original';
+	@override String get randomClue => 'Random emoji';
+	@override String get randomClueFallback => 'This clue could not be fully generated, so the original is shown.';
+}
+
 // Path: homepage
 class _Translations$homepage$en extends Translations$homepage$zh {
 	_Translations$homepage$en._(TranslationsEn root) : this._root = root, super.internal(root);
@@ -509,6 +536,7 @@ class _Translations$homepage$en extends Translations$homepage$zh {
 	@override String get ruisi => 'Forum';
 	@override String get club => 'Club';
 	@override String get planet => 'Blog';
+	@override String get relax => 'Take a break';
 	@override String get dashboard => 'Pighub';
 	@override String get setting => 'Settings';
 	@override late final _Translations$homepage$inputPartnerData$en inputPartnerData = _Translations$homepage$inputPartnerData$en._(_root);
@@ -831,6 +859,9 @@ class _Translations$setting$en extends Translations$setting$zh {
 	@override String get scanAirconQr => 'Scan aircon QR code';
 	@override String get pickAirconQrImage => 'Choose QR image';
 	@override String get airconCameraUnavailable => 'Camera scanning is unavailable on this platform. Choose a QR image or enter the IMEI manually.';
+	@override String get airconScanHint => 'Tap to focus. If the aircon is far away and stays blurry when zoomed in, take a photo with the system camera instead.';
+	@override String get airconTakePhoto => 'Take a photo with the system camera';
+	@override String airconCameraError({required Object error}) => 'Unable to open the camera: ${error}';
 	@override String get notificationSetting => 'Notification Settings';
 	@override String get courseReminderSetting => 'Pre-class Reminder Settings';
 	@override String get courseReminderDescription => 'Configure pre-class reminder notifications';
@@ -2905,6 +2936,23 @@ extension on TranslationsEn {
 			'experiment.scoreHint3' => 'Due to the lack of data for recognization, it is necessary to check twice.',
 			'experimentController.noPassword' => 'Experiment password is not set, please set up one in the setting',
 			'experimentController.loginFailed' => 'Login failed',
+			'guessBook.title' => 'Emoji Book Quiz',
+			'guessBook.entryDescription' => 'Guess the book from the emoji',
+			'guessBook.empty' => 'There are no questions yet.',
+			'guessBook.question' => 'Which book do these emoji represent?',
+			'guessBook.instruction' => 'Choose an answer below.',
+			'guessBook.correct' => 'Correct!',
+			'guessBook.answer' => ({required Object answer}) => 'Correct answer: ${answer}',
+			'guessBook.next' => 'Next question',
+			'guessBook.reveal' => 'Show answer',
+			'guessBook.choiceMode' => 'Multiple choice',
+			'guessBook.inputMode' => 'Type answer',
+			'guessBook.inputInstruction' => 'Enter the book title.',
+			'guessBook.inputLabel' => 'Book title',
+			'guessBook.submit' => 'Submit answer',
+			'guessBook.originalClue' => 'Original',
+			'guessBook.randomClue' => 'Random emoji',
+			'guessBook.randomClueFallback' => 'This clue could not be fully generated, so the original is shown.',
 			'homepage.title' => 'School Info Center',
 			'homepage.loading' => 'Loading',
 			'homepage.loaded' => 'Message updated',
@@ -2926,6 +2974,7 @@ extension on TranslationsEn {
 			'homepage.ruisi' => 'Forum',
 			'homepage.club' => 'Club',
 			'homepage.planet' => 'Blog',
+			'homepage.relax' => 'Take a break',
 			'homepage.dashboard' => 'Pighub',
 			'homepage.setting' => 'Settings',
 			'homepage.inputPartnerData.routeNotExist' => 'Import path does not exist:P',
@@ -2959,6 +3008,8 @@ extension on TranslationsEn {
 			'homepage.classTableCard.errorInfoText' => 'An error occurred',
 			'homepage.classTableCard.fetchingInfoText' => 'Loading',
 			'homepage.classTableCard.noArrangementInfoText' => 'No schedule at the moment',
+			_ => null,
+		} ?? switch (path) {
 			'homepage.classTableCard.scheduleFetchingMessage' => 'Schedule is loading, please check again soon',
 			'homepage.classTableCard.scheduleErrorMessage' => 'Failed to load schedule, please try again later',
 			'homepage.classTableCard.scheduleFetchingInfoText' => 'Loading schedule',
@@ -2977,8 +3028,6 @@ extension on TranslationsEn {
 			'homepage.classTableCard.seat' => ({required Object seatnum}) => 'Seat ${seatnum}',
 			'homepage.electricityCard.title' => 'Electricity and Hydroenergy Information',
 			'homepage.electricityCard.currentElectricity' => ({required Object amount}) => '${amount} kWh remains',
-			_ => null,
-		} ?? switch (path) {
 			'homepage.electricityCard.cacheNotice' => ({required Object date}) => 'Last fetch date: ${date}',
 			'homepage.libraryCard.title' => 'Library Info',
 			'homepage.libraryCard.currentBorrow' => ({required Object count}) => 'Borrowing ${count} book(s)',
@@ -3384,6 +3433,9 @@ extension on TranslationsEn {
 			'setting.scanAirconQr' => 'Scan aircon QR code',
 			'setting.pickAirconQrImage' => 'Choose QR image',
 			'setting.airconCameraUnavailable' => 'Camera scanning is unavailable on this platform. Choose a QR image or enter the IMEI manually.',
+			'setting.airconScanHint' => 'Tap to focus. If the aircon is far away and stays blurry when zoomed in, take a photo with the system camera instead.',
+			'setting.airconTakePhoto' => 'Take a photo with the system camera',
+			'setting.airconCameraError' => ({required Object error}) => 'Unable to open the camera: ${error}',
 			'setting.notificationSetting' => 'Notification Settings',
 			'setting.courseReminderSetting' => 'Pre-class Reminder Settings',
 			'setting.courseReminderDescription' => 'Configure pre-class reminder notifications',
@@ -3470,6 +3522,8 @@ extension on TranslationsEn {
 			'setting.changeColorDialog.kDefault' => 'Default',
 			'setting.changeColorDialog.blue' => 'Sky Blue',
 			'setting.changeColorDialog.deepPurple' => 'Deep Purple',
+			_ => null,
+		} ?? switch (path) {
 			'setting.changeColorDialog.green' => 'Spring Green',
 			'setting.changeColorDialog.orange' => 'Asuka Orange',
 			'setting.changeColorDialog.pink' => 'Sakura Pink',
@@ -3491,8 +3545,6 @@ extension on TranslationsEn {
 			'setting.changeElectricityAccount.pleaseInput' => ({required Object unit_or_zone_code}) => 'Please input ${unit_or_zone_code}',
 			'setting.changeElectricityAccount.successfulFetch' => ({required Object account_number}) => 'Successful fetching account: ${account_number}',
 			'setting.changeElectricityAccount.failedFetch' => ({required Object e}) => 'Failed to fetch: ${e}',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeElectricityAccount.accountSaved' => ({required Object account_number}) => 'Account saved：${account_number}',
 			'setting.changeElectricityAccount.unknownCodingPattern' => 'Unknown coding pattern',
 			'setting.changeElectricityAccount.selectBuilding' => 'Select Building',
