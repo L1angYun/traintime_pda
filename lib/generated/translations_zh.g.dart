@@ -115,9 +115,10 @@ class Translations$classtable$zh {
 
 	// Translations
 	late final Translations$classtable$partnerClasstable$zh partnerClasstable = Translations$classtable$partnerClasstable$zh.internal(_root);
+	late final Translations$classtable$weekBar$zh weekBar = Translations$classtable$weekBar$zh.internal(_root);
 
-	/// zh: '我的日程表'
-	String get pageTitle => '我的日程表';
+	/// zh: '日程表'
+	String get pageTitle => '日程表';
 
 	/// zh: '{partner_name}的日程表'
 	String partnerPageTitle({required Object partner_name}) => '${partner_name}的日程表';
@@ -1138,6 +1139,9 @@ class Translations$homepage$zh {
 
 	/// zh: '放松一下'
 	String get relax => '放松一下';
+
+	/// zh: '整天学习不会玩，聪明孩子也会傻'
+	String get relaxMessage => '整天学习不会玩，聪明孩子也会傻';
 
 	/// zh: '猪图鉴赏'
 	String get dashboard => '猪图鉴赏';
@@ -2176,6 +2180,27 @@ class Translations$toolbox$zh {
 
 	/// zh: '补充其他功能'
 	String get discoverDescription => '补充其他功能';
+
+	/// zh: '通知查询'
+	String get noticeSearch => '通知查询';
+
+	/// zh: '不要错过通知'
+	String get noticeDescription => '不要错过通知';
+
+	/// zh: '搜索关键词（近30天的通知标题）'
+	String get noticeHint => '搜索关键词（近30天的通知标题）';
+
+	/// zh: '如:转专业'
+	String get noticePlaceholder => '如:转专业';
+
+	/// zh: '部分来源未查完'
+	String get noticeIncomplete => '部分来源未查完';
+
+	/// zh: '已查栏目中没有匹配的通知'
+	String get noticeEmpty => '已查栏目中没有匹配的通知';
+
+	/// zh: '无法打开原文链接'
+	String get noticeOpenError => '无法打开原文链接';
 }
 
 // Path: weekday
@@ -2494,6 +2519,21 @@ class Translations$classtable$partnerClasstable$zh {
 	late final Translations$classtable$partnerClasstable$nameDialog$zh nameDialog = Translations$classtable$partnerClasstable$nameDialog$zh.internal(_root);
 }
 
+// Path: classtable.weekBar
+class Translations$classtable$weekBar$zh {
+	Translations$classtable$weekBar$zh.internal(this._root);
+
+	final Translations _root; // ignore: unused_field
+
+	// Translations
+
+	/// zh: '固定周次栏'
+	String get pin => '固定周次栏';
+
+	/// zh: '收起周次栏'
+	String get unpin => '收起周次栏';
+}
+
 // Path: classtable.popupMenu
 class Translations$classtable$popupMenu$zh {
 	Translations$classtable$popupMenu$zh.internal(this._root);
@@ -2631,8 +2671,8 @@ class Translations$classtable$statusBanner$zh {
 	/// zh: '正在更新：{sources}'
 	String loading({required Object sources}) => '正在更新：${sources}';
 
-	/// zh: '当前使用缓存：{sources}'
-	String cache({required Object sources}) => '当前使用缓存：${sources}';
+	/// zh: '读取缓存：{sources}'
+	String cache({required Object sources}) => '读取缓存：${sources}';
 
 	/// zh: '以下信息加载失败：{sources}'
 	String errorSummary({required Object sources}) => '以下信息加载失败：${sources}';
@@ -4915,6 +4955,33 @@ class Translations$setting$classTableStylePage$zh {
 
 	// Translations
 
+	/// zh: '毛玻璃背景'
+	String get frostedSection => '毛玻璃背景';
+
+	/// zh: '启用毛玻璃背景'
+	String get frostedEnabled => '启用毛玻璃背景';
+
+	/// zh: '关闭后各控件只保留半透明底色，可省电、更流畅'
+	String get frostedEnabledHint => '关闭后各控件只保留半透明底色，可省电、更流畅';
+
+	/// zh: '课程卡片模糊'
+	String get frostedCardSigma => '课程卡片模糊';
+
+	/// zh: '时间轴模糊'
+	String get frostedTimeLineSigma => '时间轴模糊';
+
+	/// zh: '日期栏模糊'
+	String get frostedDateRowSigma => '日期栏模糊';
+
+	/// zh: '周次栏模糊'
+	String get frostedWeekBarSigma => '周次栏模糊';
+
+	/// zh: '状态横幅模糊'
+	String get frostedBannerSigma => '状态横幅模糊';
+
+	/// zh: '导航栏模糊'
+	String get frostedAppBarSigma => '导航栏模糊';
+
 	/// zh: '时间指示设置'
 	String get currentTimeSettingsTitle => '时间指示设置';
 
@@ -5222,7 +5289,9 @@ extension on Translations {
 			'classtable.partnerClasstable.nameDialog.cancel' => '我就这一个甜心',
 			'classtable.partnerClasstable.nameDialog.accept' => '提交',
 			'classtable.partnerClasstable.nameDialog.blankInput' => '输入空白!',
-			'classtable.pageTitle' => '我的日程表',
+			'classtable.weekBar.pin' => '固定周次栏',
+			'classtable.weekBar.unpin' => '收起周次栏',
+			'classtable.pageTitle' => '日程表',
 			'classtable.partnerPageTitle' => ({required Object partner_name}) => '${partner_name}的日程表',
 			'classtable.popupMenu.notArranged' => '查看未安排课程信息',
 			'classtable.popupMenu.classChanged' => '查看课程安排调整信息',
@@ -5259,7 +5328,7 @@ extension on Translations {
 			'classtable.statusSource.otherExperiment' => '其他实验',
 			'classtable.errorDialogTitle' => '错误信息概览',
 			'classtable.statusBanner.loading' => ({required Object sources}) => '正在更新：${sources}',
-			'classtable.statusBanner.cache' => ({required Object sources}) => '当前使用缓存：${sources}',
+			'classtable.statusBanner.cache' => ({required Object sources}) => '读取缓存：${sources}',
 			'classtable.statusBanner.errorSummary' => ({required Object sources}) => '以下信息加载失败：${sources}',
 			'classtable.emptyState.noCourse' => ({required Object semester_code}) => '${semester_code} 学期没有课程安排。',
 			'classtable.emptyState.withExam' => ({required Object semester_code}) => '${semester_code} 学期没有课程安排，但有考试安排。',
@@ -5636,6 +5705,7 @@ extension on Translations {
 			'homepage.ruisi' => '睿思论坛',
 			'homepage.club' => '社团推荐',
 			'homepage.relax' => '放松一下',
+			'homepage.relaxMessage' => '整天学习不会玩，聪明孩子也会傻',
 			'homepage.dashboard' => '猪图鉴赏',
 			'homepage.planet' => '博客星球',
 			'homepage.setting' => '设置',
@@ -5667,11 +5737,11 @@ extension on Translations {
 			'homepage.classTableCard.onHoliday' => '假期中',
 			'homepage.classTableCard.errorMessage' => ({required Object error}) => '遇到错误：${error}',
 			'homepage.classTableCard.fetchingMessage' => '正在获取课表',
+			_ => null,
+		} ?? switch (path) {
 			'homepage.classTableCard.errorInfoText' => '遇到错误',
 			'homepage.classTableCard.fetchingInfoText' => '正在加载',
 			'homepage.classTableCard.noArrangementInfoText' => '暂无日程',
-			_ => null,
-		} ?? switch (path) {
 			'homepage.classTableCard.scheduleFetchingMessage' => '日程正在加载，请稍后查看',
 			'homepage.classTableCard.scheduleErrorMessage' => '日程加载失败，请稍后重试',
 			'homepage.classTableCard.scheduleFetchingInfoText' => '正在加载日程',
@@ -6181,11 +6251,11 @@ extension on Translations {
 			'setting.needCloseDialog.title' => '请关闭应用',
 			'setting.needCloseDialog.content' => '因为技术限制，用户需要自行关闭窗口，然后重新打开应用。',
 			'setting.changeColorDialog.title' => '颜色设置',
+			_ => null,
+		} ?? switch (path) {
 			'setting.changeColorDialog.kDefault' => '默认颜色',
 			'setting.changeColorDialog.blue' => '聪明蓝',
 			'setting.changeColorDialog.deepPurple' => '基佬紫',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeColorDialog.green' => '春风绿',
 			'setting.changeColorDialog.orange' => '明日香橙',
 			'setting.changeColorDialog.pink' => '樱花粉',
@@ -6371,6 +6441,15 @@ extension on Translations {
 			'setting.backgroundBlurOff' => '关闭',
 			'setting.classTableStyleSetting' => '课表显示与样式',
 			'setting.classTableStyleDescription' => '时间指示和课程卡片样式',
+			'setting.classTableStylePage.frostedSection' => '毛玻璃背景',
+			'setting.classTableStylePage.frostedEnabled' => '启用毛玻璃背景',
+			'setting.classTableStylePage.frostedEnabledHint' => '关闭后各控件只保留半透明底色，可省电、更流畅',
+			'setting.classTableStylePage.frostedCardSigma' => '课程卡片模糊',
+			'setting.classTableStylePage.frostedTimeLineSigma' => '时间轴模糊',
+			'setting.classTableStylePage.frostedDateRowSigma' => '日期栏模糊',
+			'setting.classTableStylePage.frostedWeekBarSigma' => '周次栏模糊',
+			'setting.classTableStylePage.frostedBannerSigma' => '状态横幅模糊',
+			'setting.classTableStylePage.frostedAppBarSigma' => '导航栏模糊',
 			'setting.classTableStylePage.currentTimeSettingsTitle' => '时间指示设置',
 			'setting.classTableStylePage.classColorSettingsTitle' => '课表样式设置',
 			'setting.classTableStylePage.currentTimeSection' => '时间指示设置',
@@ -6443,6 +6522,13 @@ extension on Translations {
 			'toolbox.physicsDescription' => '希望操作顺利',
 			'toolbox.discover' => '睿思导航',
 			'toolbox.discoverDescription' => '补充其他功能',
+			'toolbox.noticeSearch' => '通知查询',
+			'toolbox.noticeDescription' => '不要错过通知',
+			'toolbox.noticeHint' => '搜索关键词（近30天的通知标题）',
+			'toolbox.noticePlaceholder' => '如:转专业',
+			'toolbox.noticeIncomplete' => '部分来源未查完',
+			'toolbox.noticeEmpty' => '已查栏目中没有匹配的通知',
+			'toolbox.noticeOpenError' => '无法打开原文链接',
 			'weekday.monday' => '周一',
 			'weekday.tuesday' => '周二',
 			'weekday.wednesday' => '周三',

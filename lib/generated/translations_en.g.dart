@@ -102,7 +102,8 @@ class _Translations$classtable$en extends Translations$classtable$zh {
 
 	// Translations
 	@override late final _Translations$classtable$partnerClasstable$en partnerClasstable = _Translations$classtable$partnerClasstable$en._(_root);
-	@override String get pageTitle => 'My Schedule';
+	@override late final _Translations$classtable$weekBar$en weekBar = _Translations$classtable$weekBar$en._(_root);
+	@override String get pageTitle => 'Schedule';
 	@override String partnerPageTitle({required Object partner_name}) => '${partner_name}\'s Schedule';
 	@override late final _Translations$classtable$popupMenu$en popupMenu = _Translations$classtable$popupMenu$en._(_root);
 	@override late final _Translations$classtable$visualSettings$en visualSettings = _Translations$classtable$visualSettings$en._(_root);
@@ -537,6 +538,7 @@ class _Translations$homepage$en extends Translations$homepage$zh {
 	@override String get club => 'Club';
 	@override String get planet => 'Blog';
 	@override String get relax => 'Take a break';
+	@override String get relaxMessage => 'All work and no play makes Jack a dull boy.';
 	@override String get dashboard => 'Pighub';
 	@override String get setting => 'Settings';
 	@override late final _Translations$homepage$inputPartnerData$en inputPartnerData = _Translations$homepage$inputPartnerData$en._(_root);
@@ -1000,6 +1002,13 @@ class _Translations$toolbox$en extends Translations$toolbox$zh {
 	@override String get physicsDescription => 'Hope the operation goes smoothly';
 	@override String get discover => 'Ruisi Navigation';
 	@override String get discoverDescription => 'Lots other functions';
+	@override String get noticeSearch => 'Notice search';
+	@override String get noticeDescription => 'Don\'t miss any notices';
+	@override String get noticeHint => 'Search keywords (notice titles from the last 30 days)';
+	@override String get noticePlaceholder => 'e.g. changing majors';
+	@override String get noticeIncomplete => 'Some sources could not be fully searched';
+	@override String get noticeEmpty => 'No matches in the lists checked';
+	@override String get noticeOpenError => 'Could not open the original notice';
 }
 
 // Path: weekday
@@ -1164,6 +1173,17 @@ class _Translations$classtable$partnerClasstable$en extends Translations$classta
 	@override late final _Translations$classtable$partnerClasstable$nameDialog$en nameDialog = _Translations$classtable$partnerClasstable$nameDialog$en._(_root);
 }
 
+// Path: classtable.weekBar
+class _Translations$classtable$weekBar$en extends Translations$classtable$weekBar$zh {
+	_Translations$classtable$weekBar$en._(TranslationsEn root) : this._root = root, super.internal(root);
+
+	final TranslationsEn _root; // ignore: unused_field
+
+	// Translations
+	@override String get pin => 'Pin the week bar';
+	@override String get unpin => 'Collapse the week bar';
+}
+
 // Path: classtable.popupMenu
 class _Translations$classtable$popupMenu$en extends Translations$classtable$popupMenu$zh {
 	_Translations$classtable$popupMenu$en._(TranslationsEn root) : this._root = root, super.internal(root);
@@ -1232,7 +1252,7 @@ class _Translations$classtable$statusBanner$en extends Translations$classtable$s
 
 	// Translations
 	@override String loading({required Object sources}) => 'Updating: ${sources}';
-	@override String cache({required Object sources}) => 'Using cached data: ${sources}';
+	@override String cache({required Object sources}) => 'Reading from cache: ${sources}';
 	@override String errorSummary({required Object sources}) => 'Failed to load: ${sources}';
 }
 
@@ -2366,6 +2386,15 @@ class _Translations$setting$classTableStylePage$en extends Translations$setting$
 	final TranslationsEn _root; // ignore: unused_field
 
 	// Translations
+	@override String get frostedSection => 'Frosted backgrounds';
+	@override String get frostedEnabled => 'Enable frosted backgrounds';
+	@override String get frostedEnabledHint => 'When off, the controls keep their translucent tint and drop the blur';
+	@override String get frostedCardSigma => 'Course card blur';
+	@override String get frostedTimeLineSigma => 'Time line blur';
+	@override String get frostedDateRowSigma => 'Date row blur';
+	@override String get frostedWeekBarSigma => 'Week bar blur';
+	@override String get frostedBannerSigma => 'Status banner blur';
+	@override String get frostedAppBarSigma => 'Navigation bar blur';
 	@override String get currentTimeSettingsTitle => 'Time indicator settings';
 	@override String get classColorSettingsTitle => 'Class schedule style settings';
 	@override String get currentTimeSection => 'Time indicator settings';
@@ -2560,7 +2589,9 @@ extension on TranslationsEn {
 			'classtable.partnerClasstable.nameDialog.cancel' => 'There\'s nobody other than my sweetie',
 			'classtable.partnerClasstable.nameDialog.accept' => 'Submit',
 			'classtable.partnerClasstable.nameDialog.blankInput' => 'Input is blank!',
-			'classtable.pageTitle' => 'My Schedule',
+			'classtable.weekBar.pin' => 'Pin the week bar',
+			'classtable.weekBar.unpin' => 'Collapse the week bar',
+			'classtable.pageTitle' => 'Schedule',
 			'classtable.partnerPageTitle' => ({required Object partner_name}) => '${partner_name}\'s Schedule',
 			'classtable.popupMenu.notArranged' => 'View unarranged classes',
 			'classtable.popupMenu.classChanged' => 'View schedule changes',
@@ -2597,7 +2628,7 @@ extension on TranslationsEn {
 			'classtable.statusSource.otherExperiment' => 'Other Experiments',
 			'classtable.errorDialogTitle' => 'Error Info',
 			'classtable.statusBanner.loading' => ({required Object sources}) => 'Updating: ${sources}',
-			'classtable.statusBanner.cache' => ({required Object sources}) => 'Using cached data: ${sources}',
+			'classtable.statusBanner.cache' => ({required Object sources}) => 'Reading from cache: ${sources}',
 			'classtable.statusBanner.errorSummary' => ({required Object sources}) => 'Failed to load: ${sources}',
 			'classtable.emptyState.noCourse' => ({required Object semester_code}) => 'No classes are arranged for semester ${semester_code}.',
 			'classtable.emptyState.withExam' => ({required Object semester_code}) => 'No classes are arranged for semester ${semester_code}, but exam arrangements are available.',
@@ -2975,6 +3006,7 @@ extension on TranslationsEn {
 			'homepage.club' => 'Club',
 			'homepage.planet' => 'Blog',
 			'homepage.relax' => 'Take a break',
+			'homepage.relaxMessage' => 'All work and no play makes Jack a dull boy.',
 			'homepage.dashboard' => 'Pighub',
 			'homepage.setting' => 'Settings',
 			'homepage.inputPartnerData.routeNotExist' => 'Import path does not exist:P',
@@ -3005,11 +3037,11 @@ extension on TranslationsEn {
 			'homepage.classTableCard.onHoliday' => 'On vacation',
 			'homepage.classTableCard.errorMessage' => ({required Object error}) => 'An error occurred: ${error}',
 			'homepage.classTableCard.fetchingMessage' => 'Fetching class schedule',
+			_ => null,
+		} ?? switch (path) {
 			'homepage.classTableCard.errorInfoText' => 'An error occurred',
 			'homepage.classTableCard.fetchingInfoText' => 'Loading',
 			'homepage.classTableCard.noArrangementInfoText' => 'No schedule at the moment',
-			_ => null,
-		} ?? switch (path) {
 			'homepage.classTableCard.scheduleFetchingMessage' => 'Schedule is loading, please check again soon',
 			'homepage.classTableCard.scheduleErrorMessage' => 'Failed to load schedule, please try again later',
 			'homepage.classTableCard.scheduleFetchingInfoText' => 'Loading schedule',
@@ -3519,11 +3551,11 @@ extension on TranslationsEn {
 			'setting.needCloseDialog.title' => 'Crashed',
 			'setting.needCloseDialog.content' => 'Due to technical limitations, you need to close the window manually and then reopen the app.',
 			'setting.changeColorDialog.title' => 'Color setting',
+			_ => null,
+		} ?? switch (path) {
 			'setting.changeColorDialog.kDefault' => 'Default',
 			'setting.changeColorDialog.blue' => 'Sky Blue',
 			'setting.changeColorDialog.deepPurple' => 'Deep Purple',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeColorDialog.green' => 'Spring Green',
 			'setting.changeColorDialog.orange' => 'Asuka Orange',
 			'setting.changeColorDialog.pink' => 'Sakura Pink',
@@ -3709,6 +3741,15 @@ extension on TranslationsEn {
 			'setting.backgroundBlurOff' => 'Off',
 			'setting.classTableStyleSetting' => 'Class schedule display & style',
 			'setting.classTableStyleDescription' => 'Time indicator and course card style',
+			'setting.classTableStylePage.frostedSection' => 'Frosted backgrounds',
+			'setting.classTableStylePage.frostedEnabled' => 'Enable frosted backgrounds',
+			'setting.classTableStylePage.frostedEnabledHint' => 'When off, the controls keep their translucent tint and drop the blur',
+			'setting.classTableStylePage.frostedCardSigma' => 'Course card blur',
+			'setting.classTableStylePage.frostedTimeLineSigma' => 'Time line blur',
+			'setting.classTableStylePage.frostedDateRowSigma' => 'Date row blur',
+			'setting.classTableStylePage.frostedWeekBarSigma' => 'Week bar blur',
+			'setting.classTableStylePage.frostedBannerSigma' => 'Status banner blur',
+			'setting.classTableStylePage.frostedAppBarSigma' => 'Navigation bar blur',
 			'setting.classTableStylePage.currentTimeSettingsTitle' => 'Time indicator settings',
 			'setting.classTableStylePage.classColorSettingsTitle' => 'Class schedule style settings',
 			'setting.classTableStylePage.currentTimeSection' => 'Time indicator settings',
@@ -3781,6 +3822,13 @@ extension on TranslationsEn {
 			'toolbox.physicsDescription' => 'Hope the operation goes smoothly',
 			'toolbox.discover' => 'Ruisi Navigation',
 			'toolbox.discoverDescription' => 'Lots other functions',
+			'toolbox.noticeSearch' => 'Notice search',
+			'toolbox.noticeDescription' => 'Don\'t miss any notices',
+			'toolbox.noticeHint' => 'Search keywords (notice titles from the last 30 days)',
+			'toolbox.noticePlaceholder' => 'e.g. changing majors',
+			'toolbox.noticeIncomplete' => 'Some sources could not be fully searched',
+			'toolbox.noticeEmpty' => 'No matches in the lists checked',
+			'toolbox.noticeOpenError' => 'Could not open the original notice',
 			'weekday.monday' => 'Mon.',
 			'weekday.tuesday' => 'Tue.',
 			'weekday.wednesday' => 'Wed.',
