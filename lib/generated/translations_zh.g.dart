@@ -2190,6 +2190,9 @@ class Translations$toolbox$zh {
 	/// zh: '搜索关键词（近30天的通知标题）'
 	String get noticeHint => '搜索关键词（近30天的通知标题）';
 
+	/// zh: '当前可能未连接校园网，部分通知来源需要校园网访问。'
+	String get noticeSchoolNetworkWarning => '当前可能未连接校园网，部分通知来源需要校园网访问。';
+
 	/// zh: '如:转专业'
 	String get noticePlaceholder => '如:转专业';
 
@@ -2614,11 +2617,11 @@ class Translations$classtable$visualSettings$zh {
 	/// zh: '亮度: {value}'
 	String activeBrightnessFactor({required Object value}) => '亮度: ${value}';
 
-	/// zh: '边框透明度: {value}'
-	String activeBorderAlpha({required Object value}) => '边框透明度: ${value}';
+	/// zh: '边框不透明度: {value}'
+	String activeBorderAlpha({required Object value}) => '边框不透明度: ${value}';
 
-	/// zh: '底色透明度: {value}'
-	String activeInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	/// zh: '底色不透明度: {value}'
+	String activeInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 
 	/// zh: '已结束课程样式'
 	String get completedSection => '已结束课程样式';
@@ -2632,11 +2635,11 @@ class Translations$classtable$visualSettings$zh {
 	/// zh: '文字饱和度: {value}'
 	String completedTextSaturationFactor({required Object value}) => '文字饱和度: ${value}';
 
-	/// zh: '边框透明度: {value}'
-	String completedBorderAlpha({required Object value}) => '边框透明度: ${value}';
+	/// zh: '边框不透明度: {value}'
+	String completedBorderAlpha({required Object value}) => '边框不透明度: ${value}';
 
-	/// zh: '底色透明度: {value}'
-	String completedInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	/// zh: '底色不透明度: {value}'
+	String completedInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 }
 
 // Path: classtable.statusSource
@@ -2842,8 +2845,8 @@ class Translations$classtable$classAdd$zh {
 	/// zh: '选择上课时间'
 	String get inputTimeHint => '选择上课时间';
 
-	/// zh: '上课周次'
-	String get inputTimeWeekdayHint => '上课周次';
+	/// zh: '星期'
+	String get inputTimeWeekdayHint => '星期';
 
 	/// zh: '上课时间'
 	String get inputStartTimeHint => '上课时间';
@@ -4649,6 +4652,9 @@ class Translations$setting$aboutPage$zh {
 	/// zh: '开发：修复滑块不对齐问题'
 	String get chitao1234 => '开发：修复滑块不对齐问题';
 
+	/// zh: '开发：课程表美化'
+	String get chiiaya => '开发：课程表美化';
+
 	/// zh: '开发：系统日历最新课表同步'
 	String get copperkoi => '开发：系统日历最新课表同步';
 
@@ -4702,6 +4708,9 @@ class Translations$setting$aboutPage$zh {
 
 	/// zh: '设计：iOS 和 Android 图标 / 支持：冠名 XDYou'
 	String get lsy223622 => '设计：iOS 和 Android 图标 / 支持：冠名 XDYou';
+
+	/// zh: '开发：校园通知查询'
+	String get lumdust => '开发：校园通知查询';
 
 	/// zh: '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译'
 	String get mrbrilliant2046 => '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译';
@@ -4835,11 +4844,11 @@ class Translations$setting$editor$zh {
 	/// zh: '亮度'
 	String get brightness => '亮度';
 
-	/// zh: '边框透明度'
-	String get borderOpacity => '边框透明度';
+	/// zh: '边框不透明度'
+	String get borderOpacity => '边框不透明度';
 
-	/// zh: '底色透明度'
-	String get fillOpacity => '底色透明度';
+	/// zh: '底色不透明度'
+	String get fillOpacity => '底色不透明度';
 
 	/// zh: '底色饱和度'
 	String get fillSaturation => '底色饱和度';
@@ -4918,6 +4927,9 @@ class Translations$setting$fontSizePage$zh {
 	final Translations _root; // ignore: unused_field
 
 	// Translations
+
+	/// zh: '苹果用户请先关闭系统设置中的“粗体文本”，再调整字体。可通过以下任一路径找到该选项： 设置 → 显示与亮度 → 粗体文本 设置 → 辅助功能 → 显示与文字大小 → 粗体文本'
+	String get iosPreview => '苹果用户请先关闭系统设置中的“粗体文本”，再调整字体。可通过以下任一路径找到该选项：\n设置 → 显示与亮度 → 粗体文本\n设置 → 辅助功能 → 显示与文字大小 → 粗体文本';
 
 	/// zh: '字体大小'
 	String get sizeTitle => '字体大小';
@@ -5009,11 +5021,11 @@ class Translations$setting$classTableStylePage$zh {
 	/// zh: '亮度: {value}'
 	String activeBrightnessFactor({required Object value}) => '亮度: ${value}';
 
-	/// zh: '边框透明度: {value}'
-	String activeBorderAlpha({required Object value}) => '边框透明度: ${value}';
+	/// zh: '边框不透明度: {value}'
+	String activeBorderAlpha({required Object value}) => '边框不透明度: ${value}';
 
-	/// zh: '底色透明度: {value}'
-	String activeInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	/// zh: '底色不透明度: {value}'
+	String activeInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 
 	/// zh: '已结束课程样式'
 	String get completedSection => '已结束课程样式';
@@ -5030,11 +5042,11 @@ class Translations$setting$classTableStylePage$zh {
 	/// zh: '文字饱和度: {value}'
 	String completedTextSaturationFactor({required Object value}) => '文字饱和度: ${value}';
 
-	/// zh: '边框透明度: {value}'
-	String completedBorderAlpha({required Object value}) => '边框透明度: ${value}';
+	/// zh: '边框不透明度: {value}'
+	String completedBorderAlpha({required Object value}) => '边框不透明度: ${value}';
 
-	/// zh: '底色透明度: {value}'
-	String completedInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	/// zh: '底色不透明度: {value}'
+	String completedInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 }
 
 // Path: xduPlanet.confirmAuditDialog
@@ -5314,14 +5326,14 @@ extension on Translations {
 			'classtable.visualSettings.showTodayColumnHighlight' => '强调显示今天的纵列',
 			'classtable.visualSettings.unfinishedSection' => '课程样式',
 			'classtable.visualSettings.activeBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
-			'classtable.visualSettings.activeBorderAlpha' => ({required Object value}) => '边框透明度: ${value}',
-			'classtable.visualSettings.activeInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'classtable.visualSettings.activeBorderAlpha' => ({required Object value}) => '边框不透明度: ${value}',
+			'classtable.visualSettings.activeInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'classtable.visualSettings.completedSection' => '已结束课程样式',
 			'classtable.visualSettings.completedSaturationFactor' => ({required Object value}) => '底色饱和度: ${value}',
 			'classtable.visualSettings.completedBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
 			'classtable.visualSettings.completedTextSaturationFactor' => ({required Object value}) => '文字饱和度: ${value}',
-			'classtable.visualSettings.completedBorderAlpha' => ({required Object value}) => '边框透明度: ${value}',
-			'classtable.visualSettings.completedInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'classtable.visualSettings.completedBorderAlpha' => ({required Object value}) => '边框不透明度: ${value}',
+			'classtable.visualSettings.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'classtable.statusSource.classTable' => '课表',
 			'classtable.statusSource.exam' => '考试',
 			'classtable.statusSource.physicsExperiment' => '物理实验',
@@ -5374,7 +5386,7 @@ extension on Translations {
 			'classtable.classAdd.inputClassroomHint' => '教室位置(选填)',
 			'classtable.classAdd.inputWeekHint' => '选择上课周次',
 			'classtable.classAdd.inputTimeHint' => '选择上课时间',
-			'classtable.classAdd.inputTimeWeekdayHint' => '上课周次',
+			'classtable.classAdd.inputTimeWeekdayHint' => '星期',
 			'classtable.classAdd.inputStartTimeHint' => '上课时间',
 			'classtable.classAdd.inputEndTimeHint' => '下课时间',
 			'classtable.classAdd.wheelChooseHint' => ({required Object index}) => '第 ${index} 节',
@@ -6346,6 +6358,7 @@ extension on Translations {
 			'setting.aboutPage.breezeline' => '支持：无价值无意义的产品经理(他自己的描述)',
 			'setting.aboutPage.cafebabe' => '支持：提供彩蛋代码 / 开发：2026版本滑块验证码适配',
 			'setting.aboutPage.chitao1234' => '开发：修复滑块不对齐问题',
+			'setting.aboutPage.chiiaya' => '开发：课程表美化',
 			'setting.aboutPage.copperkoi' => '开发：系统日历最新课表同步',
 			'setting.aboutPage.dimole' => '开发支持：辅助修复滑块问题',
 			'setting.aboutPage.elitewars' => '设计：体育成绩页面',
@@ -6364,6 +6377,7 @@ extension on Translations {
 			'setting.aboutPage.lichtyy' => '设计：配色，空白页面贴图 / 开发：实验系统页面读取代码',
 			'setting.aboutPage.lqsyH' => '支持：推文宣传图片制作',
 			'setting.aboutPage.lsy223622' => '设计：iOS 和 Android 图标 / 支持：冠名 XDYou',
+			'setting.aboutPage.lumdust' => '开发：校园通知查询',
 			'setting.aboutPage.mrbrilliant2046' => '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译',
 			'setting.aboutPage.nancunchild' => '开发：图书馆搜索功能 / 国际化：优化英语翻译',
 			'setting.aboutPage.nkanf' => '开发：课程表时间进度展示（初版方案） / 支持：MacOS 构建支持',
@@ -6405,8 +6419,8 @@ extension on Translations {
 			'setting.editor.electricityUnit' => '度',
 			'setting.editor.textPreview' => '课程安排 · TrainTime PDA · 0123456789',
 			'setting.editor.brightness' => '亮度',
-			'setting.editor.borderOpacity' => '边框透明度',
-			'setting.editor.fillOpacity' => '底色透明度',
+			'setting.editor.borderOpacity' => '边框不透明度',
+			'setting.editor.fillOpacity' => '底色不透明度',
 			'setting.editor.fillSaturation' => '底色饱和度',
 			'setting.editor.textSaturation' => '文字饱和度',
 			'setting.editor.backgroundBlur' => '背景模糊程度',
@@ -6425,6 +6439,7 @@ extension on Translations {
 			'setting.navigation.notificationsDescription' => '课前提醒与通知管理',
 			'setting.navigation.coreDescription' => '日志、缓存清理与退出登录',
 			'setting.fontSizeSetting' => '字体大小与粗细',
+			'setting.fontSizePage.iosPreview' => '苹果用户请先关闭系统设置中的“粗体文本”，再调整字体。可通过以下任一路径找到该选项：\n设置 → 显示与亮度 → 粗体文本\n设置 → 辅助功能 → 显示与文字大小 → 粗体文本',
 			'setting.fontSizePage.sizeTitle' => '字体大小',
 			'setting.fontSizePage.weightTitle' => '字体粗细',
 			'setting.fontSizePage.previewTitle' => '预览',
@@ -6459,15 +6474,15 @@ extension on Translations {
 			'setting.classTableStylePage.activeSection' => '课程卡片样式',
 			'setting.classTableStylePage.unfinishedSection' => '课程卡片样式',
 			'setting.classTableStylePage.activeBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
-			'setting.classTableStylePage.activeBorderAlpha' => ({required Object value}) => '边框透明度: ${value}',
-			'setting.classTableStylePage.activeInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'setting.classTableStylePage.activeBorderAlpha' => ({required Object value}) => '边框不透明度: ${value}',
+			'setting.classTableStylePage.activeInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classTableStylePage.completedSection' => '已结束课程样式',
 			'setting.classTableStylePage.completedStyleEnabled' => '已结束课程样式区分',
 			'setting.classTableStylePage.completedSaturationFactor' => ({required Object value}) => '底色饱和度: ${value}',
 			'setting.classTableStylePage.completedBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
 			'setting.classTableStylePage.completedTextSaturationFactor' => ({required Object value}) => '文字饱和度: ${value}',
-			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '边框透明度: ${value}',
-			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '边框不透明度: ${value}',
+			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classSwiftExplain' => '正数错后开学日期 负数提前开学日期',
 			'sponsorship.title' => '欢迎使用 XDYou 的鸿蒙版本',
 			'sponsorship.dialogTitle' => '详细信息',
@@ -6525,6 +6540,7 @@ extension on Translations {
 			'toolbox.noticeSearch' => '通知查询',
 			'toolbox.noticeDescription' => '不要错过通知',
 			'toolbox.noticeHint' => '搜索关键词（近30天的通知标题）',
+			'toolbox.noticeSchoolNetworkWarning' => '当前可能未连接校园网，部分通知来源需要校园网访问。',
 			'toolbox.noticePlaceholder' => '如:转专业',
 			'toolbox.noticeIncomplete' => '部分来源未查完',
 			'toolbox.noticeEmpty' => '已查栏目中没有匹配的通知',

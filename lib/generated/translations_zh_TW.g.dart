@@ -1005,6 +1005,7 @@ class _Translations$toolbox$zh_TW extends Translations$toolbox$zh {
 	@override String get noticeSearch => '通知查詢';
 	@override String get noticeDescription => '不要錯過通知';
 	@override String get noticeHint => '搜尋關鍵詞（近30天的通知標題）';
+	@override String get noticeSchoolNetworkWarning => '目前可能未連接校園網路，部分通知來源需要校園網路才能存取。';
 	@override String get noticePlaceholder => '如:轉專業';
 	@override String get noticeIncomplete => '部分來源未查完';
 	@override String get noticeEmpty => '已查欄目中沒有符合的通知';
@@ -1221,14 +1222,14 @@ class _Translations$classtable$visualSettings$zh_TW extends Translations$classta
 	@override String get showTodayColumnHighlight => '強調顯示今天的縱列';
 	@override String get unfinishedSection => '課程樣式';
 	@override String activeBrightnessFactor({required Object value}) => '亮度: ${value}';
-	@override String activeBorderAlpha({required Object value}) => '邊框透明度: ${value}';
-	@override String activeInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	@override String activeBorderAlpha({required Object value}) => '邊框不透明度: ${value}';
+	@override String activeInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 	@override String get completedSection => '已結束課程樣式';
 	@override String completedSaturationFactor({required Object value}) => '底色飽和度: ${value}';
 	@override String completedBrightnessFactor({required Object value}) => '亮度: ${value}';
 	@override String completedTextSaturationFactor({required Object value}) => '文字飽和度: ${value}';
-	@override String completedBorderAlpha({required Object value}) => '邊框透明度: ${value}';
-	@override String completedInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	@override String completedBorderAlpha({required Object value}) => '邊框不透明度: ${value}';
+	@override String completedInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 }
 
 // Path: classtable.statusSource
@@ -1345,7 +1346,7 @@ class _Translations$classtable$classAdd$zh_TW extends Translations$classtable$cl
 	@override String get inputClassroomHint => '教室位置(選填)';
 	@override String get inputWeekHint => '選擇上課周次';
 	@override String get inputTimeHint => '選擇上課時間';
-	@override String get inputTimeWeekdayHint => '上課周次';
+	@override String get inputTimeWeekdayHint => '上課星期';
 	@override String get inputStartTimeHint => '上課時間';
 	@override String get inputEndTimeHint => '下課時間';
 	@override String wheelChooseHint({required Object index}) => '第 ${index} 節';
@@ -2254,6 +2255,7 @@ class _Translations$setting$aboutPage$zh_TW extends Translations$setting$aboutPa
 	@override String get breezeline => '支持：無價值無意義的產品經理(他自己的描述)';
 	@override String get cafebabe => '支持：提供彩蛋代碼 / 開發：2026版本滑塊驗證碼適配';
 	@override String get chitao1234 => '開發：修復滑塊不對齊問題';
+	@override String get chiiaya => '開發：課程表美化';
 	@override String get copperkoi => '開發：系統日曆最新課表同步';
 	@override String get dimole => '開發支持：輔助修復滑塊問題';
 	@override String get elitewars => '設計：體育成績頁面';
@@ -2272,6 +2274,7 @@ class _Translations$setting$aboutPage$zh_TW extends Translations$setting$aboutPa
 	@override String get lichtyy => '設計：配色，空白頁面貼圖 / 開發：實驗系統頁面讀取代碼';
 	@override String get lqsyH => '支持：推文宣傳圖片製作';
 	@override String get lsy223622 => '設計：iOS 和 Android 圖標 / 支持：冠名 XDYou';
+	@override String get lumdust => '開發：校園通知查詢';
 	@override String get mrbrilliant2046 => '支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯';
 	@override String get nancunchild => '開發：圖書館搜索功能 / 國際化：優化英語翻譯';
 	@override String get nkanf => '開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持';
@@ -2322,8 +2325,8 @@ class _Translations$setting$editor$zh_TW extends Translations$setting$editor$zh 
 	@override String get electricityUnit => '度';
 	@override String get textPreview => '課程安排 · TrainTime PDA · 0123456789';
 	@override String get brightness => '亮度';
-	@override String get borderOpacity => '邊框透明度';
-	@override String get fillOpacity => '底色透明度';
+	@override String get borderOpacity => '邊框不透明度';
+	@override String get fillOpacity => '底色不透明度';
 	@override String get fillSaturation => '底色飽和度';
 	@override String get textSaturation => '文字飽和度';
 	@override String get backgroundBlur => '背景模糊程度';
@@ -2368,6 +2371,7 @@ class _Translations$setting$fontSizePage$zh_TW extends Translations$setting$font
 	final TranslationsZhTw _root; // ignore: unused_field
 
 	// Translations
+	@override String get iosPreview => '蘋果用戶請先關閉系統設定中的「粗體文字」，再調整字體。可透過以下任一路徑找到該選項：\n設定 → 螢幕顯示與亮度 → 粗體文字\n設定 → 輔助使用 → 顯示與文字大小 → 粗體文字';
 	@override String get sizeTitle => '字體大小';
 	@override String get weightTitle => '字體粗細';
 	@override String get previewTitle => '預覽';
@@ -2404,15 +2408,15 @@ class _Translations$setting$classTableStylePage$zh_TW extends Translations$setti
 	@override String get activeSection => '課程卡片樣式';
 	@override String get unfinishedSection => '課程卡片樣式';
 	@override String activeBrightnessFactor({required Object value}) => '亮度: ${value}';
-	@override String activeBorderAlpha({required Object value}) => '邊框透明度: ${value}';
-	@override String activeInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	@override String activeBorderAlpha({required Object value}) => '邊框不透明度: ${value}';
+	@override String activeInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 	@override String get completedSection => '已結束課程樣式';
 	@override String get completedStyleEnabled => '已結束課程樣式區分';
 	@override String completedSaturationFactor({required Object value}) => '底色飽和度: ${value}';
 	@override String completedBrightnessFactor({required Object value}) => '亮度: ${value}';
 	@override String completedTextSaturationFactor({required Object value}) => '文字飽和度: ${value}';
-	@override String completedBorderAlpha({required Object value}) => '邊框透明度: ${value}';
-	@override String completedInnerAlpha({required Object value}) => '底色透明度: ${value}';
+	@override String completedBorderAlpha({required Object value}) => '邊框不透明度: ${value}';
+	@override String completedInnerAlpha({required Object value}) => '底色不透明度: ${value}';
 }
 
 // Path: xduPlanet.confirmAuditDialog
@@ -2614,14 +2618,14 @@ extension on TranslationsZhTw {
 			'classtable.visualSettings.showTodayColumnHighlight' => '強調顯示今天的縱列',
 			'classtable.visualSettings.unfinishedSection' => '課程樣式',
 			'classtable.visualSettings.activeBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
-			'classtable.visualSettings.activeBorderAlpha' => ({required Object value}) => '邊框透明度: ${value}',
-			'classtable.visualSettings.activeInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'classtable.visualSettings.activeBorderAlpha' => ({required Object value}) => '邊框不透明度: ${value}',
+			'classtable.visualSettings.activeInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'classtable.visualSettings.completedSection' => '已結束課程樣式',
 			'classtable.visualSettings.completedSaturationFactor' => ({required Object value}) => '底色飽和度: ${value}',
 			'classtable.visualSettings.completedBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
 			'classtable.visualSettings.completedTextSaturationFactor' => ({required Object value}) => '文字飽和度: ${value}',
-			'classtable.visualSettings.completedBorderAlpha' => ({required Object value}) => '邊框透明度: ${value}',
-			'classtable.visualSettings.completedInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'classtable.visualSettings.completedBorderAlpha' => ({required Object value}) => '邊框不透明度: ${value}',
+			'classtable.visualSettings.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'classtable.statusSource.classTable' => '課表',
 			'classtable.statusSource.exam' => '考試',
 			'classtable.statusSource.physicsExperiment' => '物理實驗',
@@ -2674,7 +2678,7 @@ extension on TranslationsZhTw {
 			'classtable.classAdd.inputClassroomHint' => '教室位置(選填)',
 			'classtable.classAdd.inputWeekHint' => '選擇上課周次',
 			'classtable.classAdd.inputTimeHint' => '選擇上課時間',
-			'classtable.classAdd.inputTimeWeekdayHint' => '上課周次',
+			'classtable.classAdd.inputTimeWeekdayHint' => '上課星期',
 			'classtable.classAdd.inputStartTimeHint' => '上課時間',
 			'classtable.classAdd.inputEndTimeHint' => '下課時間',
 			'classtable.classAdd.wheelChooseHint' => ({required Object index}) => '第 ${index} 節',
@@ -3646,6 +3650,7 @@ extension on TranslationsZhTw {
 			'setting.aboutPage.breezeline' => '支持：無價值無意義的產品經理(他自己的描述)',
 			'setting.aboutPage.cafebabe' => '支持：提供彩蛋代碼 / 開發：2026版本滑塊驗證碼適配',
 			'setting.aboutPage.chitao1234' => '開發：修復滑塊不對齊問題',
+			'setting.aboutPage.chiiaya' => '開發：課程表美化',
 			'setting.aboutPage.copperkoi' => '開發：系統日曆最新課表同步',
 			'setting.aboutPage.dimole' => '開發支持：輔助修復滑塊問題',
 			'setting.aboutPage.elitewars' => '設計：體育成績頁面',
@@ -3664,6 +3669,7 @@ extension on TranslationsZhTw {
 			'setting.aboutPage.lichtyy' => '設計：配色，空白頁面貼圖 / 開發：實驗系統頁面讀取代碼',
 			'setting.aboutPage.lqsyH' => '支持：推文宣傳圖片製作',
 			'setting.aboutPage.lsy223622' => '設計：iOS 和 Android 圖標 / 支持：冠名 XDYou',
+			'setting.aboutPage.lumdust' => '開發：校園通知查詢',
 			'setting.aboutPage.mrbrilliant2046' => '支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯',
 			'setting.aboutPage.nancunchild' => '開發：圖書館搜索功能 / 國際化：優化英語翻譯',
 			'setting.aboutPage.nkanf' => '開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持',
@@ -3705,8 +3711,8 @@ extension on TranslationsZhTw {
 			'setting.editor.electricityUnit' => '度',
 			'setting.editor.textPreview' => '課程安排 · TrainTime PDA · 0123456789',
 			'setting.editor.brightness' => '亮度',
-			'setting.editor.borderOpacity' => '邊框透明度',
-			'setting.editor.fillOpacity' => '底色透明度',
+			'setting.editor.borderOpacity' => '邊框不透明度',
+			'setting.editor.fillOpacity' => '底色不透明度',
 			'setting.editor.fillSaturation' => '底色飽和度',
 			'setting.editor.textSaturation' => '文字飽和度',
 			'setting.editor.backgroundBlur' => '背景模糊程度',
@@ -3725,6 +3731,7 @@ extension on TranslationsZhTw {
 			'setting.navigation.notificationsDescription' => '課前提醒與通知管理',
 			'setting.navigation.coreDescription' => '日誌、快取清理與登出',
 			'setting.fontSizeSetting' => '字體大小與粗細',
+			'setting.fontSizePage.iosPreview' => '蘋果用戶請先關閉系統設定中的「粗體文字」，再調整字體。可透過以下任一路徑找到該選項：\n設定 → 螢幕顯示與亮度 → 粗體文字\n設定 → 輔助使用 → 顯示與文字大小 → 粗體文字',
 			'setting.fontSizePage.sizeTitle' => '字體大小',
 			'setting.fontSizePage.weightTitle' => '字體粗細',
 			'setting.fontSizePage.previewTitle' => '預覽',
@@ -3759,15 +3766,15 @@ extension on TranslationsZhTw {
 			'setting.classTableStylePage.activeSection' => '課程卡片樣式',
 			'setting.classTableStylePage.unfinishedSection' => '課程卡片樣式',
 			'setting.classTableStylePage.activeBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
-			'setting.classTableStylePage.activeBorderAlpha' => ({required Object value}) => '邊框透明度: ${value}',
-			'setting.classTableStylePage.activeInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'setting.classTableStylePage.activeBorderAlpha' => ({required Object value}) => '邊框不透明度: ${value}',
+			'setting.classTableStylePage.activeInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classTableStylePage.completedSection' => '已結束課程樣式',
 			'setting.classTableStylePage.completedStyleEnabled' => '已結束課程樣式區分',
 			'setting.classTableStylePage.completedSaturationFactor' => ({required Object value}) => '底色飽和度: ${value}',
 			'setting.classTableStylePage.completedBrightnessFactor' => ({required Object value}) => '亮度: ${value}',
 			'setting.classTableStylePage.completedTextSaturationFactor' => ({required Object value}) => '文字飽和度: ${value}',
-			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '邊框透明度: ${value}',
-			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色透明度: ${value}',
+			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '邊框不透明度: ${value}',
+			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classSwiftExplain' => '正數錯後開學日期 負數提前開學日期',
 			'sponsorship.title' => '歡迎使用 XDYou 的鴻蒙版本',
 			'sponsorship.dialogTitle' => '詳細資訊',
@@ -3825,6 +3832,7 @@ extension on TranslationsZhTw {
 			'toolbox.noticeSearch' => '通知查詢',
 			'toolbox.noticeDescription' => '不要錯過通知',
 			'toolbox.noticeHint' => '搜尋關鍵詞（近30天的通知標題）',
+			'toolbox.noticeSchoolNetworkWarning' => '目前可能未連接校園網路，部分通知來源需要校園網路才能存取。',
 			'toolbox.noticePlaceholder' => '如:轉專業',
 			'toolbox.noticeIncomplete' => '部分來源未查完',
 			'toolbox.noticeEmpty' => '已查欄目中沒有符合的通知',

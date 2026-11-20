@@ -246,6 +246,7 @@ about_page:
   breezeline: 支持：無價值無意義的產品經理(他自己的描述)
   cafebabe: 支持：提供彩蛋代碼 / 開發：2026版本滑塊驗證碼適配
   chitao1234: 開發：修復滑塊不對齊問題
+  chiiaya: 開發：課程表美化
   copperkoi: 開發：系統日曆最新課表同步
   dimole: 開發支持：輔助修復滑塊問題
   elitewars: 設計：體育成績頁面
@@ -264,6 +265,7 @@ about_page:
   lichtyy: 設計：配色，空白頁面貼圖 / 開發：實驗系統頁面讀取代碼
   lqsy-h: 支持：推文宣傳圖片製作
   lsy223622: 設計：iOS 和 Android 圖標 / 支持：冠名 XDYou
+  lumdust: 開發：校園通知查詢
   mrbrilliant2046: 支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯
   nancunchild: 開發：圖書館搜索功能 / 國際化：優化英語翻譯
   nkanf: 開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持
@@ -312,8 +314,8 @@ editor:
   electricity_unit: 度
   text_preview: 課程安排 · TrainTime PDA · 0123456789
   brightness: 亮度
-  border_opacity: 邊框透明度
-  fill_opacity: 底色透明度
+  border_opacity: 邊框不透明度
+  fill_opacity: 底色不透明度
   fill_saturation: 底色飽和度
   text_saturation: 文字飽和度
   background_blur: 背景模糊程度
@@ -335,6 +337,7 @@ navigation:
   core_description: 日誌、快取清理與登出
 font_size_setting: 字體大小與粗細
 font_size_page:
+  ios_preview: "蘋果用戶請先關閉系統設定中的「粗體文字」，再調整字體。可透過以下任一路徑找到該選項：\n設定 → 螢幕顯示與亮度 → 粗體文字\n設定 → 輔助使用 → 顯示與文字大小 → 粗體文字"
   size_title: 字體大小
   weight_title: 字體粗細
   preview_title: 預覽
@@ -370,13 +373,13 @@ class_table_style_page:
   active_section: 課程卡片樣式
   unfinished_section: 課程卡片樣式
   active_brightness_factor: '亮度: {value}'
-  active_border_alpha: '邊框透明度: {value}'
-  active_inner_alpha: '底色透明度: {value}'
+  active_border_alpha: '邊框不透明度: {value}'
+  active_inner_alpha: '底色不透明度: {value}'
   completed_section: 已結束課程樣式
   completed_style_enabled: 已結束課程樣式區分
   completed_saturation_factor: '底色飽和度: {value}'
   completed_brightness_factor: '亮度: {value}'
   completed_text_saturation_factor: '文字飽和度: {value}'
-  completed_border_alpha: '邊框透明度: {value}'
-  completed_inner_alpha: '底色透明度: {value}'
+  completed_border_alpha: '邊框不透明度: {value}'
+  completed_inner_alpha: '底色不透明度: {value}'
 class_swift_explain: 正數錯後開學日期 負數提前開學日期

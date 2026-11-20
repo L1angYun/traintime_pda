@@ -1005,6 +1005,7 @@ class _Translations$toolbox$en extends Translations$toolbox$zh {
 	@override String get noticeSearch => 'Notice search';
 	@override String get noticeDescription => 'Don\'t miss any notices';
 	@override String get noticeHint => 'Search keywords (notice titles from the last 30 days)';
+	@override String get noticeSchoolNetworkWarning => 'You may not be connected to the campus network. Some notice sources require it.';
 	@override String get noticePlaceholder => 'e.g. changing majors';
 	@override String get noticeIncomplete => 'Some sources could not be fully searched';
 	@override String get noticeEmpty => 'No matches in the lists checked';
@@ -1018,13 +1019,13 @@ class _Translations$weekday$en extends Translations$weekday$zh {
 	final TranslationsEn _root; // ignore: unused_field
 
 	// Translations
-	@override String get monday => 'Mon.';
-	@override String get tuesday => 'Tue.';
-	@override String get wednesday => 'Wed.';
-	@override String get thursday => 'Thu.';
-	@override String get friday => 'Fri.';
-	@override String get saturday => 'Sat.';
-	@override String get sunday => 'Sun.';
+	@override String get monday => 'Mon';
+	@override String get tuesday => 'Tue';
+	@override String get wednesday => 'Wed';
+	@override String get thursday => 'Thu';
+	@override String get friday => 'Fri';
+	@override String get saturday => 'Sat';
+	@override String get sunday => 'Sun';
 }
 
 // Path: xduPlanet
@@ -2254,6 +2255,7 @@ class _Translations$setting$aboutPage$en extends Translations$setting$aboutPage$
 	@override String get breezeline => 'Support: valueless and meaningless product manager (from his own description)';
 	@override String get cafebabe => 'Support: provide Easter egg code / Development: Development: New Slider \'26';
 	@override String get chitao1234 => 'Development: fix slider misalignment issue';
+	@override String get chiiaya => 'Development: timetable visual improvements';
 	@override String get copperkoi => 'Development: latest time arrangement sync to calendar';
 	@override String get dimole => 'Development support: assist in fixing slider issue';
 	@override String get elitewars => 'Design: sports score page';
@@ -2272,6 +2274,7 @@ class _Translations$setting$aboutPage$en extends Translations$setting$aboutPage$
 	@override String get lichtyy => 'Design: color pattern and blank page picture / Development: HTML reader for the experiment system';
 	@override String get lqsyH => 'Support: Promotion Picture';
 	@override String get lsy223622 => 'Design: iOS and Android icons / Support: titled XDYou';
+	@override String get lumdust => 'Development: campus notice search';
 	@override String get mrbrilliant2046 => 'Support: Provided the school net user guide / Internationalization: English correction';
 	@override String get nancunchild => 'Development: library search function / Internationalization: English correction';
 	@override String get nkanf => 'Development: Class progress indicator (original) / Support: MacOS build support';
@@ -2368,6 +2371,7 @@ class _Translations$setting$fontSizePage$en extends Translations$setting$fontSiz
 	final TranslationsEn _root; // ignore: unused_field
 
 	// Translations
+	@override String get iosPreview => 'Apple users: turn off Bold Text in Settings before adjusting the font. You can find it in either location:\nSettings → Display & Brightness → Bold Text\nSettings → Accessibility → Display & Text Size → Bold Text';
 	@override String get sizeTitle => 'Font size';
 	@override String get weightTitle => 'Font weight';
 	@override String get previewTitle => 'Preview';
@@ -3646,6 +3650,7 @@ extension on TranslationsEn {
 			'setting.aboutPage.breezeline' => 'Support: valueless and meaningless product manager (from his own description)',
 			'setting.aboutPage.cafebabe' => 'Support: provide Easter egg code / Development: Development: New Slider \'26',
 			'setting.aboutPage.chitao1234' => 'Development: fix slider misalignment issue',
+			'setting.aboutPage.chiiaya' => 'Development: timetable visual improvements',
 			'setting.aboutPage.copperkoi' => 'Development: latest time arrangement sync to calendar',
 			'setting.aboutPage.dimole' => 'Development support: assist in fixing slider issue',
 			'setting.aboutPage.elitewars' => 'Design: sports score page',
@@ -3664,6 +3669,7 @@ extension on TranslationsEn {
 			'setting.aboutPage.lichtyy' => 'Design: color pattern and blank page picture / Development: HTML reader for the experiment system',
 			'setting.aboutPage.lqsyH' => 'Support: Promotion Picture',
 			'setting.aboutPage.lsy223622' => 'Design: iOS and Android icons / Support: titled XDYou',
+			'setting.aboutPage.lumdust' => 'Development: campus notice search',
 			'setting.aboutPage.mrbrilliant2046' => 'Support: Provided the school net user guide / Internationalization: English correction',
 			'setting.aboutPage.nancunchild' => 'Development: library search function / Internationalization: English correction',
 			'setting.aboutPage.nkanf' => 'Development: Class progress indicator (original) / Support: MacOS build support',
@@ -3725,6 +3731,7 @@ extension on TranslationsEn {
 			'setting.navigation.notificationsDescription' => 'Course reminders and notifications',
 			'setting.navigation.coreDescription' => 'Logs, cached data and sign out',
 			'setting.fontSizeSetting' => 'Font size & weight',
+			'setting.fontSizePage.iosPreview' => 'Apple users: turn off Bold Text in Settings before adjusting the font. You can find it in either location:\nSettings → Display & Brightness → Bold Text\nSettings → Accessibility → Display & Text Size → Bold Text',
 			'setting.fontSizePage.sizeTitle' => 'Font size',
 			'setting.fontSizePage.weightTitle' => 'Font weight',
 			'setting.fontSizePage.previewTitle' => 'Preview',
@@ -3825,17 +3832,18 @@ extension on TranslationsEn {
 			'toolbox.noticeSearch' => 'Notice search',
 			'toolbox.noticeDescription' => 'Don\'t miss any notices',
 			'toolbox.noticeHint' => 'Search keywords (notice titles from the last 30 days)',
+			'toolbox.noticeSchoolNetworkWarning' => 'You may not be connected to the campus network. Some notice sources require it.',
 			'toolbox.noticePlaceholder' => 'e.g. changing majors',
 			'toolbox.noticeIncomplete' => 'Some sources could not be fully searched',
 			'toolbox.noticeEmpty' => 'No matches in the lists checked',
 			'toolbox.noticeOpenError' => 'Could not open the original notice',
-			'weekday.monday' => 'Mon.',
-			'weekday.tuesday' => 'Tue.',
-			'weekday.wednesday' => 'Wed.',
-			'weekday.thursday' => 'Thu.',
-			'weekday.friday' => 'Fri.',
-			'weekday.saturday' => 'Sat.',
-			'weekday.sunday' => 'Sun.',
+			'weekday.monday' => 'Mon',
+			'weekday.tuesday' => 'Tue',
+			'weekday.wednesday' => 'Wed',
+			'weekday.thursday' => 'Thu',
+			'weekday.friday' => 'Fri',
+			'weekday.saturday' => 'Sat',
+			'weekday.sunday' => 'Sun',
 			'xduPlanet.all' => 'All',
 			'xduPlanet.loading' => 'Loading, please wait <(=ω=)>',
 			'xduPlanet.unknownAuthor' => 'Unknown author',

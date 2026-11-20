@@ -9,8 +9,9 @@ import 'package:watermeter/page/classtable/class_table_view/class_table_time_lin
 import 'package:watermeter/page/classtable/class_table_view/class_table_view.dart';
 import 'package:watermeter/page/classtable/class_table_view/classtable_date_row.dart';
 import 'package:watermeter/page/classtable/class_table_view/current_time_indicator.dart';
-import 'package:watermeter/page/classtable/classtable_constant.dart';
-import 'package:watermeter/page/classtable/classtable_state.dart';
+import 'package:watermeter/page/classtable/model/classtable_constant.dart';
+import 'package:watermeter/page/classtable/model/classtable_widget_state.dart';
+import 'package:watermeter/page/classtable/classtable_scope.dart';
 
 /// The class table sheet.
 ///
@@ -27,7 +28,6 @@ class ClassTableSheet extends StatefulWidget {
     this.onPageChanged,
     this.enableVerticalScrolling = true,
     this.verticalPhysics,
-    this.heightReference,
     this.bottomClearance = 0,
   });
 
@@ -47,12 +47,6 @@ class ClassTableSheet extends StatefulWidget {
   /// there the same pull would fight the page and it clamps instead. Null keeps the timetable's
   /// own behaviour.
   final ScrollPhysics? verticalPhysics;
-
-  /// The height the blocks are scaled against, [classTableHeightReference] when null.
-  ///
-  /// A fixed reference rather than the viewport, so the blocks keep their size whether the week bar
-  /// is docked or collapsed, and in the settings preview, which has no viewport of its own.
-  final double? heightReference;
 
   /// The room kept after the last period, for the bottom of the display.
   ///
@@ -78,11 +72,10 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
   double _dateRowHeight = 0;
 
   double get _timeIndicatorTopClearance {
-    if (!CurrentTimeIndicatorConfig.enabled) return 0;
-    final double indicatorHeight = CurrentTimeIndicatorConfig.showTimeLabel
-        ? CurrentTimeIndicatorConfig.labelHeight
-        : CurrentTimeIndicatorConfig.lineThickness;
-    final double clearance = indicatorHeight / 2 - 3;
+    /// Reserve for the largest indicator (with its mini clock label) in either mode. Keeping this
+    /// independent of the indicator switches prevents toggling either the line or its label from
+    /// changing the scrollable table's height or shifting the time axis.
+    final double clearance = CurrentTimeIndicatorConfig.labelHeight / 2 - 3;
     return clearance > 0 ? clearance : 0;
   }
 
@@ -111,7 +104,7 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
   }
 
   DateTime _firstDayOfWeek(int index) {
-    final state = ClassTableState.of(context)!.controllers;
+    final state = ClasstableScope.of(context);
     return state.startDay
         .add(Duration(days: 7 * state.offset))
         .add(Duration(days: 7 * index));
@@ -127,9 +120,15 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
 
     return LayoutBuilder(
       builder: (context, constraints) {
-        final double available =
-            widget.heightReference ?? classTableHeightReference;
         final double timeIndicatorTopClearance = _timeIndicatorTopClearance;
+        final double topGap = _dateRowHeight + timeIndicatorTopClearance;
+        final double available = widget.enableVerticalScrolling
+            ? constraints.maxHeight -
+                  topGap -
+                  classTableSheetEndGap -
+                  widget.bottomClearance +
+                  midRowHeight
+            : classTableHeightReference;
 
         /// Measured once and handed down, so the time line, the grid and the floating indicators
         /// cannot drift apart: the column is as wide as its widest label needs, and a block is never
@@ -174,9 +173,7 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
                 child: Column(
                   children: [
                     /// Room for the floating date row and the top of the time-indicator capsule.
-                    SizedBox(
-                      height: _dateRowHeight + timeIndicatorTopClearance,
-                    ),
+                    SizedBox(height: topGap),
 
                     SizedBox(
                       height: gridHeight,
@@ -186,7 +183,11 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
                         children: [
                           /// The classes, below everything else, so a card sliding in from the
                           /// next week passes behind the time line rather than over it.
-                          _pages(timeColumnWidth, blockUnit),
+                          _pages(
+                            timeColumnWidth,
+                            blockUnit,
+                            constraints.maxWidth,
+                          ),
 
                           /// Laid out once for the whole table, so it does not page with the weeks.
                           ClassTableTimeLine(
@@ -223,16 +224,27 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
               left: 0,
               right: 0,
               top: 0,
-              child: ClassTableDateRow(
-                key: _dateRowKey,
-                index: widget.singleIndex,
-                firstDayOfWeek: _firstDayOfWeek,
-                timeColumnWidth: timeColumnWidth,
+              child: NotificationListener<SizeChangedLayoutNotification>(
+                onNotification: (_) {
+                  WidgetsBinding.instance.addPostFrameCallback(
+                    _measureDateRow,
+                  );
+                  return false;
+                },
+                child: SizeChangedLayoutNotifier(
+                  child: ClassTableDateRow(
+                    key: _dateRowKey,
+                    index: widget.singleIndex,
+                    firstDayOfWeek: _firstDayOfWeek,
+                    timeColumnWidth: timeColumnWidth,
 
-                /// Handed the pages so the headers can slide with them rather than flipping over
-                /// once the week has already changed.
-                pageControl: widget.pageControl,
-                semesterLength: widget.semesterLength,
+                    /// Handed the pages so the headers can slide with them rather than flipping over
+                    /// once the week has already changed.
+                    pageControl: widget.pageControl,
+                    semesterLength: widget.semesterLength,
+                    maxWidth: constraints.maxWidth,
+                  ),
+                ),
               ),
             ),
           ],
@@ -253,13 +265,14 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
     );
   }
 
-  Widget _pages(double timeColumnWidth, double blockUnit) {
+  Widget _pages(double timeColumnWidth, double blockUnit, double maxWidth) {
     final PageController? control = widget.pageControl;
     if (control == null) {
       return ClassTableView(
         index: widget.singleIndex,
         timeColumnWidth: timeColumnWidth,
         blockUnit: blockUnit,
+        maxWidth: maxWidth,
       );
     }
     return PageView.builder(
@@ -271,6 +284,7 @@ class _ClassTableSheetState extends State<ClassTableSheet> {
         index: index,
         timeColumnWidth: timeColumnWidth,
         blockUnit: blockUnit,
+        maxWidth: maxWidth,
       ),
     );
   }
@@ -424,14 +438,11 @@ class _CurrentTimeIndicatorLayer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ClassTableState? state = ClassTableState.of(context);
-    if (state == null) return const SizedBox.shrink();
-
-    final ClassTableWidgetState controllers = state.controllers;
+    final ClasstableWidgetState controllers = ClasstableScope.of(context);
 
     if (pageControl == null) {
       return ListenableBuilder(
-        listenable: controllers.timeTickNotifier,
+        listenable: controllers.now,
         builder: (context, _) {
           final int currentWeek = controllers.currentWeek;
           final indicator = _buildIndicator(
@@ -450,7 +461,7 @@ class _CurrentTimeIndicatorLayer extends StatelessWidget {
     return AnimatedBuilder(
       animation: Listenable.merge([
         pages,
-        controllers.timeTickNotifier,
+        controllers.now,
         if (pages.hasClients) pages.position.isScrollingNotifier,
       ]),
       builder: (context, _) {
@@ -490,7 +501,7 @@ class _CurrentTimeIndicatorLayer extends StatelessWidget {
 
   Positioned? _buildIndicator({
     required BuildContext context,
-    required ClassTableWidgetState controllers,
+    required ClasstableWidgetState controllers,
     required int currentWeek,
   }) {
     final DateTime weekStart = controllers.startDay
