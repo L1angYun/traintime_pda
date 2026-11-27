@@ -19,6 +19,7 @@ import 'package:watermeter/page/public_widget/container_transform.dart';
 import 'package:watermeter/page/public_widget/toast.dart';
 import 'package:restart_app/restart_app.dart';
 import 'package:watermeter/repository/network_client.dart';
+import 'package:watermeter/repository/notification/course_reminder_service.dart';
 import 'package:watermeter/repository/widget_state_sync.dart';
 import 'package:watermeter/controller/homepage_controller.dart';
 import 'package:watermeter/controller/update_notice_controller.dart';
@@ -187,6 +188,7 @@ class _HomePageMasterState extends State<HomePageMaster>
           return;
         }
 
+        unawaited(_ensureNotificationPermission());
         unawaited(UpdateNoticeController.i.reloadUpdateNoticeInfo());
         log.info(
           "[home][BackgroundFetchFromHome]"
@@ -209,6 +211,57 @@ class _HomePageMasterState extends State<HomePageMaster>
     }
   }
 
+
+  /// Course reminders and the Live Update of the class which is going on (the
+  /// "Super Island" of Xiaomi, the Dynamic Island of iOS) are notifications.
+  /// Without the permission neither of them can show up at all, so it is asked
+  /// for once the app is up; when it is denied, the way to the system settings
+  /// is pointed out.
+  Future<void> _ensureNotificationPermission() async {
+    final service = CourseReminderService();
+    try {
+      if (await service.checkNotificationPermission()) {
+        return;
+      }
+
+      final granted = await service.requestNotificationPermission();
+      if (granted || !mounted) {
+        return;
+      }
+      await showDialog<void>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: Text(
+            dialogContext.t.setting.notificationPage.notificationPermission,
+          ),
+          content: Text(
+            dialogContext.t.setting.notificationPage.permissionDeniedMsg,
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogContext).pop(),
+              child: Text(dialogContext.t.common.cancel),
+            ),
+            TextButton(
+              onPressed: () {
+                Navigator.of(dialogContext).pop();
+                service.openNotificationSettings();
+              },
+              child: Text(
+                dialogContext.t.setting.notificationPage.openSettings,
+              ),
+            ),
+          ],
+        ),
+      );
+    } catch (e, stackTrace) {
+      log.error(
+        "[home] Failed to ask for the notification permission",
+        e,
+        stackTrace,
+      );
+    }
+  }
   @override
   void dispose() {
     if (identical(activeIDSReAuthHandler, _idsReAuthHandler)) {
