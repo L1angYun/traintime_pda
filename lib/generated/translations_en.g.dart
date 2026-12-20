@@ -931,10 +931,10 @@ class _Translations$sponsorship$en extends Translations$sponsorship$zh {
 	final TranslationsEn _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Welcome to XDYou for HarmonyOS';
+	@override String get title => 'Thanks to Xidian Mirrors for faster downloads on campus';
 	@override String get dialogTitle => 'More information';
-	@override String get dialogContent => 'The HarmonyOS version of this app was ported by SixTeenForever, a student from 2025 grade, with the help of AI. The app was recompiled for HarmonyOS, using the same code as mine. It seems a native widget was added, but I have not seen the source code, so I am not sure. If the source code is made public, I expect to take over maintenance for a while.\n\nNote: Some features had to be removed due to app store submission requirements.\n\nAlso, the app\'s Easter egg is inspired by a certain dakimakura.\n\nBenderBlog Rodriguez 4/10/2026';
-	@override String get button => 'Huawei AppGallery';
+	@override String get dialogContent => 'Thanks to Xidian University’s open source mirror site for speeding up downloads on campus!\n\nThe site mirrors most popular software repositories, including Arch Linux, CentOS, and Ubuntu. Downloads are fast, so give it a try!\n\nI asked XDYou users on Xiaohongshu to suggest a name for this release, and that’s how we got Pingu. Thanks for all your support. I learned a lot from you!\n\nGood luck with your finals!\n\nBenderBlog Rodriguez 18/12/2026';
+	@override String get button => 'Visit Xidian Mirrors';
 }
 
 // Path: sport
@@ -1681,6 +1681,12 @@ class _Translations$ruisi$common$en extends Translations$ruisi$common$zh {
 	@override String get logout => 'Log out';
 	@override String get loggedOut => 'Logged out';
 	@override String get submit => 'Submit';
+	@override String get uploadImage => 'Upload image';
+	@override String get imageFileType => 'Only JPG, JPEG, and PNG images are supported';
+	@override String get imageUploadHint => 'No file-size limit; allowed extensions: jpg, jpeg, png';
+	@override String get imageUploadNotSupported => 'This forum does not support image uploads';
+	@override String get imageReadFailed => 'Failed to read the image';
+	@override String imageUploadFailed({required Object error}) => 'Image upload failed: ${error}';
 }
 
 // Path: ruisi.about
@@ -1747,6 +1753,16 @@ class _Translations$ruisi$login$en extends Translations$ruisi$login$zh {
 	@override String get passwordHint => 'Please enter password';
 	@override String get captcha => 'Captcha';
 	@override String get captchaHint => 'Please enter captcha';
+	@override String get captchaUnavailable => 'Captcha is unavailable';
+	@override String get captchaLoadFailed => 'Failed to load captcha';
+	@override String get pageUnavailable => 'Unable to access the login page';
+	@override String get formParseFailed => 'Unable to parse the login form';
+	@override String get requestFailed => 'Login request failed';
+	@override String get captchaIncorrect => 'Incorrect captcha';
+	@override String get credentialsIncorrect => 'Incorrect username or password';
+	@override String credentialsIncorrectWithAttempts({required Object count}) => 'Login failed. You have ${count} attempts remaining';
+	@override String get tooManyAttempts => 'Too many failed password attempts';
+	@override String get loginFailed => 'Login failed';
 	@override String get back => 'Back';
 	@override String get resetLoginState => 'Reset Login State';
 	@override String get resetConfirmTitle => 'Confirm Reset';
@@ -1848,6 +1864,9 @@ class _Translations$ruisi$search$en extends Translations$ruisi$search$zh {
 	@override String get hint => 'Search topics...';
 	@override String get inputHint => 'Enter keywords to search';
 	@override String get noResults => 'No results';
+	@override String get historyTitle => 'Search history';
+	@override String get clearAll => 'Clear all';
+	@override String get deleteTooltip => 'Delete this entry';
 }
 
 // Path: ruisi.settings
@@ -2113,6 +2132,7 @@ class _Translations$setting$changeColorDialog$en extends Translations$setting$ch
 	@override String get green => 'Spring Green';
 	@override String get orange => 'Asuka Orange';
 	@override String get pink => 'Sakura Pink';
+	@override String get dynamic => 'Dynamic Color';
 }
 
 // Path: setting.changeBrightnessDialog
@@ -2222,6 +2242,7 @@ class _Translations$setting$updateDialog$en extends Translations$setting$updateD
 	@override String get notNow => 'Not now';
 	@override String get appStore => 'Update from App Store';
 	@override String get downloadApk => 'Download APK';
+	@override String get downloadApkInSchool => 'Download from campus mirror';
 	@override String get githubRelease => 'Go to Git Release';
 	@override String newContent({required Object code}) => 'New features from version ${code}:\n';
 }
@@ -2275,6 +2296,7 @@ class _Translations$setting$aboutPage$en extends Translations$setting$aboutPage$
 	@override String get lqsyH => 'Support: Promotion Picture';
 	@override String get lsy223622 => 'Design: iOS and Android icons / Support: titled XDYou';
 	@override String get lumdust => 'Development: campus notice search';
+	@override String get muhan => 'Development: adapt timetable height to fit the full day';
 	@override String get mrbrilliant2046 => 'Support: Provided the school net user guide / Internationalization: English correction';
 	@override String get nancunchild => 'Development: library search function / Internationalization: English correction';
 	@override String get nkanf => 'Development: Class progress indicator (original) / Support: MacOS build support';
@@ -2306,6 +2328,7 @@ class _Translations$setting$aboutPage$en extends Translations$setting$aboutPage$
 	@override String get l1angyun => 'Development: Live availability of classrooms, timetable background blur, timetable layout and screen corner adaptation; fix campus network data display';
 	@override String get littlestejan => 'Development: Campus network captcha refresh and captcha input dialog improvements';
 	@override String get sixteenforever => 'Development: HarmonyOS port';
+	@override String get watercoldLin0s => 'Development: Added support for Android Monet dynamic colors';
 }
 
 // Path: setting.editor
@@ -3234,6 +3257,12 @@ extension on TranslationsEn {
 			'ruisi.common.logout' => 'Log out',
 			'ruisi.common.loggedOut' => 'Logged out',
 			'ruisi.common.submit' => 'Submit',
+			'ruisi.common.uploadImage' => 'Upload image',
+			'ruisi.common.imageFileType' => 'Only JPG, JPEG, and PNG images are supported',
+			'ruisi.common.imageUploadHint' => 'No file-size limit; allowed extensions: jpg, jpeg, png',
+			'ruisi.common.imageUploadNotSupported' => 'This forum does not support image uploads',
+			'ruisi.common.imageReadFailed' => 'Failed to read the image',
+			'ruisi.common.imageUploadFailed' => ({required Object error}) => 'Image upload failed: ${error}',
 			'ruisi.about.title' => 'About',
 			'ruisi.about.appName' => 'Ruisi',
 			'ruisi.about.subtitle' => 'Xidian University Campus Forum Client',
@@ -3273,6 +3302,16 @@ extension on TranslationsEn {
 			'ruisi.login.passwordHint' => 'Please enter password',
 			'ruisi.login.captcha' => 'Captcha',
 			'ruisi.login.captchaHint' => 'Please enter captcha',
+			'ruisi.login.captchaUnavailable' => 'Captcha is unavailable',
+			'ruisi.login.captchaLoadFailed' => 'Failed to load captcha',
+			'ruisi.login.pageUnavailable' => 'Unable to access the login page',
+			'ruisi.login.formParseFailed' => 'Unable to parse the login form',
+			'ruisi.login.requestFailed' => 'Login request failed',
+			'ruisi.login.captchaIncorrect' => 'Incorrect captcha',
+			'ruisi.login.credentialsIncorrect' => 'Incorrect username or password',
+			'ruisi.login.credentialsIncorrectWithAttempts' => ({required Object count}) => 'Login failed. You have ${count} attempts remaining',
+			'ruisi.login.tooManyAttempts' => 'Too many failed password attempts',
+			'ruisi.login.loginFailed' => 'Login failed',
 			'ruisi.login.back' => 'Back',
 			'ruisi.login.resetLoginState' => 'Reset Login State',
 			'ruisi.login.resetConfirmTitle' => 'Confirm Reset',
@@ -3324,6 +3363,9 @@ extension on TranslationsEn {
 			'ruisi.search.hint' => 'Search topics...',
 			'ruisi.search.inputHint' => 'Enter keywords to search',
 			'ruisi.search.noResults' => 'No results',
+			'ruisi.search.historyTitle' => 'Search history',
+			'ruisi.search.clearAll' => 'Clear all',
+			'ruisi.search.deleteTooltip' => 'Delete this entry',
 			'ruisi.settings.title' => 'Settings',
 			'ruisi.settings.sectionProxy' => 'Proxy',
 			'ruisi.settings.proxyEnable' => 'Enable Proxy',
@@ -3536,6 +3578,8 @@ extension on TranslationsEn {
 			'setting.clearUserClassTitle' => 'Clear Confirmation',
 			'setting.clearUserClassContent' => 'Do you want to clear all user-added courses? This function does not affect the schedule obtained from the school.',
 			'setting.clearUserClassClear' => 'Already cleared',
+			_ => null,
+		} ?? switch (path) {
 			'setting.classRefresh' => 'Force refresh class schedule',
 			'setting.classRefreshTitle' => 'Refresh Confirmation',
 			'setting.classRefreshContent' => 'Do you want to force refreshing the class schedule? If you agree, we will fetch the schedule from the school, which may takes a long time.',
@@ -3555,14 +3599,13 @@ extension on TranslationsEn {
 			'setting.needCloseDialog.title' => 'Crashed',
 			'setting.needCloseDialog.content' => 'Due to technical limitations, you need to close the window manually and then reopen the app.',
 			'setting.changeColorDialog.title' => 'Color setting',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeColorDialog.kDefault' => 'Default',
 			'setting.changeColorDialog.blue' => 'Sky Blue',
 			'setting.changeColorDialog.deepPurple' => 'Deep Purple',
 			'setting.changeColorDialog.green' => 'Spring Green',
 			'setting.changeColorDialog.orange' => 'Asuka Orange',
 			'setting.changeColorDialog.pink' => 'Sakura Pink',
+			'setting.changeColorDialog.dynamic' => 'Dynamic Color',
 			'setting.changeBrightnessDialog.title' => 'Brightness settings',
 			'setting.changeBrightnessDialog.followSetting' => 'Follow system',
 			'setting.changeBrightnessDialog.dayMode' => 'Light',
@@ -3631,6 +3674,7 @@ extension on TranslationsEn {
 			'setting.updateDialog.notNow' => 'Not now',
 			'setting.updateDialog.appStore' => 'Update from App Store',
 			'setting.updateDialog.downloadApk' => 'Download APK',
+			'setting.updateDialog.downloadApkInSchool' => 'Download from campus mirror',
 			'setting.updateDialog.githubRelease' => 'Go to Git Release',
 			'setting.updateDialog.newContent' => ({required Object code}) => 'New features from version ${code}:\n',
 			'setting.localizationDialog.title' => 'Languages',
@@ -3670,6 +3714,7 @@ extension on TranslationsEn {
 			'setting.aboutPage.lqsyH' => 'Support: Promotion Picture',
 			'setting.aboutPage.lsy223622' => 'Design: iOS and Android icons / Support: titled XDYou',
 			'setting.aboutPage.lumdust' => 'Development: campus notice search',
+			'setting.aboutPage.muhan' => 'Development: adapt timetable height to fit the full day',
 			'setting.aboutPage.mrbrilliant2046' => 'Support: Provided the school net user guide / Internationalization: English correction',
 			'setting.aboutPage.nancunchild' => 'Development: library search function / Internationalization: English correction',
 			'setting.aboutPage.nkanf' => 'Development: Class progress indicator (original) / Support: MacOS build support',
@@ -3701,6 +3746,7 @@ extension on TranslationsEn {
 			'setting.aboutPage.l1angyun' => 'Development: Live availability of classrooms, timetable background blur, timetable layout and screen corner adaptation; fix campus network data display',
 			'setting.aboutPage.littlestejan' => 'Development: Campus network captcha refresh and captcha input dialog improvements',
 			'setting.aboutPage.sixteenforever' => 'Development: HarmonyOS port',
+			'setting.aboutPage.watercoldLin0s' => 'Development: Added support for Android Monet dynamic colors',
 			'setting.editor.save' => 'Save',
 			'setting.editor.apply' => 'Apply',
 			'setting.editor.passwordSet' => 'Set',
@@ -3776,10 +3822,10 @@ extension on TranslationsEn {
 			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => 'Border opacity: ${value}',
 			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => 'Fill opacity: ${value}',
 			'setting.classSwiftExplain' => 'Positive number delays the start date, negative number advances the start date',
-			'sponsorship.title' => 'Welcome to XDYou for HarmonyOS',
+			'sponsorship.title' => 'Thanks to Xidian Mirrors for faster downloads on campus',
 			'sponsorship.dialogTitle' => 'More information',
-			'sponsorship.dialogContent' => 'The HarmonyOS version of this app was ported by SixTeenForever, a student from 2025 grade, with the help of AI. The app was recompiled for HarmonyOS, using the same code as mine. It seems a native widget was added, but I have not seen the source code, so I am not sure. If the source code is made public, I expect to take over maintenance for a while.\n\nNote: Some features had to be removed due to app store submission requirements.\n\nAlso, the app\'s Easter egg is inspired by a certain dakimakura.\n\nBenderBlog Rodriguez 4/10/2026',
-			'sponsorship.button' => 'Huawei AppGallery',
+			'sponsorship.dialogContent' => 'Thanks to Xidian University’s open source mirror site for speeding up downloads on campus!\n\nThe site mirrors most popular software repositories, including Arch Linux, CentOS, and Ubuntu. Downloads are fast, so give it a try!\n\nI asked XDYou users on Xiaohongshu to suggest a name for this release, and that’s how we got Pingu. Thanks for all your support. I learned a lot from you!\n\nGood luck with your finals!\n\nBenderBlog Rodriguez 18/12/2026',
+			'sponsorship.button' => 'Visit Xidian Mirrors',
 			'sport.title' => 'Sport Query',
 			'sport.classInfo' => 'Class information',
 			'sport.emptyClassInfo' => 'No class information found',

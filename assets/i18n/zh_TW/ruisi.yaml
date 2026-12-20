@@ -13,6 +13,12 @@ common:
   logout: 退出登錄
   logged_out: 已退出登錄
   submit: 提交
+  upload_image: 上傳圖片
+  image_file_type: 僅支援 JPG、JPEG、PNG 格式的圖片
+  image_upload_hint: '檔案大小不限；可用副檔名：jpg、jpeg、png'
+  image_upload_not_supported: 目前板塊暫不支援上傳圖片
+  image_read_failed: 讀取圖片失敗
+  image_upload_failed: '圖片上傳失敗：{error}'
 about:
   title: 關於
   app_name: 睿思
@@ -67,6 +73,16 @@ login:
   password_hint: 請輸入密碼
   captcha: 驗證碼
   captcha_hint: 請輸入驗證碼
+  captcha_unavailable: 驗證碼不可用
+  captcha_load_failed: 驗證碼載入失敗
+  page_unavailable: 無法訪問登錄頁面
+  form_parse_failed: 無法解析登錄表單
+  request_failed: 登錄請求失敗
+  captcha_incorrect: 驗證碼填寫錯誤
+  credentials_incorrect: 帳號或密碼錯誤
+  credentials_incorrect_with_attempts: 登錄失敗，您還可以嘗試 {count} 次
+  too_many_attempts: 密碼錯誤次數過多
+  login_failed: 登錄失敗
   back: 返回
   reset_login_state: 重置登錄狀態
   reset_confirm_title: 確認重置
@@ -126,6 +142,9 @@ search:
   hint: 搜索帖子...
   input_hint: 輸入關鍵詞搜索
   no_results: 無搜索結果
+  history_title: 搜索歷史
+  clear_all: 全部清除
+  delete_tooltip: 刪除此記錄
 settings:
   title: 設置
   section_proxy: 代理

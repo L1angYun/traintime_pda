@@ -931,10 +931,10 @@ class _Translations$sponsorship$zh_TW extends Translations$sponsorship$zh {
 	final TranslationsZhTw _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '歡迎使用 XDYou 的鴻蒙版本';
+	@override String get title => '感謝西電鏡像站提供校內下載加速服務';
 	@override String get dialogTitle => '詳細資訊';
-	@override String get dialogContent => '25 級學生 SixTeenForever 使用 AI 技術將本程式移植到鴻蒙系統，基本上就是重新編譯了一遍。似乎還新增了一個原生小工具，但我沒有看過原始碼，所以也不清楚。如果他公開原始碼，預計接下來會由我接手維護一段時間。\n\n注意：由於上架限制，部分功能不得不移除。\n\n另外，本程式的彩蛋是某個抱枕。\n\nBenderBlog Rodriguez 4/10/2026';
-	@override String get button => '華為應用程式商店';
+	@override String get dialogContent => '感謝西安電子科技大學開放原始碼軟體鏡像站提供校內下載加速服務！\n\n鏡像站目前收錄了絕大多數常用的軟體套件庫，包括 Arch Linux、CentOS、Ubuntu 等，下載速度也很快，歡迎大家使用！\n\n這個版本的名稱「Pingu」是我在小紅書上向本程式的使用者徵求建議後取的。感謝各位小紅書使用者的支持，我也從中學到了很多。\n\n祝大家期末考試順利！\n\nBenderBlog Rodriguez 18/12/2026';
+	@override String get button => '前往鏡像站';
 }
 
 // Path: sport
@@ -1681,6 +1681,12 @@ class _Translations$ruisi$common$zh_TW extends Translations$ruisi$common$zh {
 	@override String get logout => '退出登錄';
 	@override String get loggedOut => '已退出登錄';
 	@override String get submit => '提交';
+	@override String get uploadImage => '上傳圖片';
+	@override String get imageFileType => '僅支援 JPG、JPEG、PNG 格式的圖片';
+	@override String get imageUploadHint => '檔案大小不限；可用副檔名：jpg、jpeg、png';
+	@override String get imageUploadNotSupported => '目前板塊暫不支援上傳圖片';
+	@override String get imageReadFailed => '讀取圖片失敗';
+	@override String imageUploadFailed({required Object error}) => '圖片上傳失敗：${error}';
 }
 
 // Path: ruisi.about
@@ -1747,6 +1753,16 @@ class _Translations$ruisi$login$zh_TW extends Translations$ruisi$login$zh {
 	@override String get passwordHint => '請輸入密碼';
 	@override String get captcha => '驗證碼';
 	@override String get captchaHint => '請輸入驗證碼';
+	@override String get captchaUnavailable => '驗證碼不可用';
+	@override String get captchaLoadFailed => '驗證碼載入失敗';
+	@override String get pageUnavailable => '無法訪問登錄頁面';
+	@override String get formParseFailed => '無法解析登錄表單';
+	@override String get requestFailed => '登錄請求失敗';
+	@override String get captchaIncorrect => '驗證碼填寫錯誤';
+	@override String get credentialsIncorrect => '帳號或密碼錯誤';
+	@override String credentialsIncorrectWithAttempts({required Object count}) => '登錄失敗，您還可以嘗試 ${count} 次';
+	@override String get tooManyAttempts => '密碼錯誤次數過多';
+	@override String get loginFailed => '登錄失敗';
 	@override String get back => '返回';
 	@override String get resetLoginState => '重置登錄狀態';
 	@override String get resetConfirmTitle => '確認重置';
@@ -1848,6 +1864,9 @@ class _Translations$ruisi$search$zh_TW extends Translations$ruisi$search$zh {
 	@override String get hint => '搜索帖子...';
 	@override String get inputHint => '輸入關鍵詞搜索';
 	@override String get noResults => '無搜索結果';
+	@override String get historyTitle => '搜索歷史';
+	@override String get clearAll => '全部清除';
+	@override String get deleteTooltip => '刪除此記錄';
 }
 
 // Path: ruisi.settings
@@ -2113,6 +2132,7 @@ class _Translations$setting$changeColorDialog$zh_TW extends Translations$setting
 	@override String get green => '春風綠';
 	@override String get orange => '明日香橙';
 	@override String get pink => '櫻花粉';
+	@override String get dynamic => '動態取色';
 }
 
 // Path: setting.changeBrightnessDialog
@@ -2222,6 +2242,7 @@ class _Translations$setting$updateDialog$zh_TW extends Translations$setting$upda
 	@override String get notNow => '暫不更新';
 	@override String get appStore => 'App Store 更新';
 	@override String get downloadApk => '下載安裝包';
+	@override String get downloadApkInSchool => '校內鏡像下載';
 	@override String get githubRelease => '去 Git Release';
 	@override String newContent({required Object code}) => '版本號 ${code} 新增內容：\n';
 }
@@ -2275,6 +2296,7 @@ class _Translations$setting$aboutPage$zh_TW extends Translations$setting$aboutPa
 	@override String get lqsyH => '支持：推文宣傳圖片製作';
 	@override String get lsy223622 => '設計：iOS 和 Android 圖標 / 支持：冠名 XDYou';
 	@override String get lumdust => '開發：校園通知查詢';
+	@override String get muhan => '開發：優化課表高度，盡量完整顯示全天課程';
 	@override String get mrbrilliant2046 => '支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯';
 	@override String get nancunchild => '開發：圖書館搜索功能 / 國際化：優化英語翻譯';
 	@override String get nkanf => '開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持';
@@ -2306,6 +2328,7 @@ class _Translations$setting$aboutPage$zh_TW extends Translations$setting$aboutPa
 	@override String get l1angyun => '開發：空閒教室即時顯示、課表背景模糊、課表佈局與螢幕圓角適配；修復校園網資料顯示';
 	@override String get littlestejan => '開發：校園網驗證碼重新整理及驗證碼輸入對話框優化';
 	@override String get sixteenforever => '開發：HarmonyOS 移植';
+	@override String get watercoldLin0s => '開發：新增 Android 莫奈動態取色支援';
 }
 
 // Path: setting.editor
@@ -3234,6 +3257,12 @@ extension on TranslationsZhTw {
 			'ruisi.common.logout' => '退出登錄',
 			'ruisi.common.loggedOut' => '已退出登錄',
 			'ruisi.common.submit' => '提交',
+			'ruisi.common.uploadImage' => '上傳圖片',
+			'ruisi.common.imageFileType' => '僅支援 JPG、JPEG、PNG 格式的圖片',
+			'ruisi.common.imageUploadHint' => '檔案大小不限；可用副檔名：jpg、jpeg、png',
+			'ruisi.common.imageUploadNotSupported' => '目前板塊暫不支援上傳圖片',
+			'ruisi.common.imageReadFailed' => '讀取圖片失敗',
+			'ruisi.common.imageUploadFailed' => ({required Object error}) => '圖片上傳失敗：${error}',
 			'ruisi.about.title' => '關於',
 			'ruisi.about.appName' => '睿思',
 			'ruisi.about.subtitle' => '西安電子科技大學校園論壇客戶端',
@@ -3273,6 +3302,16 @@ extension on TranslationsZhTw {
 			'ruisi.login.passwordHint' => '請輸入密碼',
 			'ruisi.login.captcha' => '驗證碼',
 			'ruisi.login.captchaHint' => '請輸入驗證碼',
+			'ruisi.login.captchaUnavailable' => '驗證碼不可用',
+			'ruisi.login.captchaLoadFailed' => '驗證碼載入失敗',
+			'ruisi.login.pageUnavailable' => '無法訪問登錄頁面',
+			'ruisi.login.formParseFailed' => '無法解析登錄表單',
+			'ruisi.login.requestFailed' => '登錄請求失敗',
+			'ruisi.login.captchaIncorrect' => '驗證碼填寫錯誤',
+			'ruisi.login.credentialsIncorrect' => '帳號或密碼錯誤',
+			'ruisi.login.credentialsIncorrectWithAttempts' => ({required Object count}) => '登錄失敗，您還可以嘗試 ${count} 次',
+			'ruisi.login.tooManyAttempts' => '密碼錯誤次數過多',
+			'ruisi.login.loginFailed' => '登錄失敗',
 			'ruisi.login.back' => '返回',
 			'ruisi.login.resetLoginState' => '重置登錄狀態',
 			'ruisi.login.resetConfirmTitle' => '確認重置',
@@ -3324,6 +3363,9 @@ extension on TranslationsZhTw {
 			'ruisi.search.hint' => '搜索帖子...',
 			'ruisi.search.inputHint' => '輸入關鍵詞搜索',
 			'ruisi.search.noResults' => '無搜索結果',
+			'ruisi.search.historyTitle' => '搜索歷史',
+			'ruisi.search.clearAll' => '全部清除',
+			'ruisi.search.deleteTooltip' => '刪除此記錄',
 			'ruisi.settings.title' => '設置',
 			'ruisi.settings.sectionProxy' => '代理',
 			'ruisi.settings.proxyEnable' => '啟用代理',
@@ -3536,6 +3578,8 @@ extension on TranslationsZhTw {
 			'setting.clearUserClassTitle' => '確認對話框',
 			'setting.clearUserClassContent' => '是否要清除所有用戶添加課程？這個功能對從學校獲取的日程沒有影響。',
 			'setting.clearUserClassClear' => '已經清除完畢',
+			_ => null,
+		} ?? switch (path) {
 			'setting.classRefresh' => '強制刷新課表',
 			'setting.classRefreshTitle' => '確認對話框',
 			'setting.classRefreshContent' => '是否要強制刷新課表？同意後，將會從學校一站式後端重新獲取課表，耗時會比較久。',
@@ -3555,14 +3599,13 @@ extension on TranslationsZhTw {
 			'setting.needCloseDialog.title' => '請關閉應用',
 			'setting.needCloseDialog.content' => '因為技術限制，用戶需要自行關閉窗口，然後重新打開應用。',
 			'setting.changeColorDialog.title' => '顏色設置',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeColorDialog.kDefault' => '默認顏色',
 			'setting.changeColorDialog.blue' => '聰明藍',
 			'setting.changeColorDialog.deepPurple' => '基佬紫',
 			'setting.changeColorDialog.green' => '春風綠',
 			'setting.changeColorDialog.orange' => '明日香橙',
 			'setting.changeColorDialog.pink' => '櫻花粉',
+			'setting.changeColorDialog.dynamic' => '動態取色',
 			'setting.changeBrightnessDialog.title' => '亮度設置',
 			'setting.changeBrightnessDialog.followSetting' => '跟隨系統',
 			'setting.changeBrightnessDialog.dayMode' => '淺色',
@@ -3631,6 +3674,7 @@ extension on TranslationsZhTw {
 			'setting.updateDialog.notNow' => '暫不更新',
 			'setting.updateDialog.appStore' => 'App Store 更新',
 			'setting.updateDialog.downloadApk' => '下載安裝包',
+			'setting.updateDialog.downloadApkInSchool' => '校內鏡像下載',
 			'setting.updateDialog.githubRelease' => '去 Git Release',
 			'setting.updateDialog.newContent' => ({required Object code}) => '版本號 ${code} 新增內容：\n',
 			'setting.localizationDialog.title' => '修改語言',
@@ -3670,6 +3714,7 @@ extension on TranslationsZhTw {
 			'setting.aboutPage.lqsyH' => '支持：推文宣傳圖片製作',
 			'setting.aboutPage.lsy223622' => '設計：iOS 和 Android 圖標 / 支持：冠名 XDYou',
 			'setting.aboutPage.lumdust' => '開發：校園通知查詢',
+			'setting.aboutPage.muhan' => '開發：優化課表高度，盡量完整顯示全天課程',
 			'setting.aboutPage.mrbrilliant2046' => '支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯',
 			'setting.aboutPage.nancunchild' => '開發：圖書館搜索功能 / 國際化：優化英語翻譯',
 			'setting.aboutPage.nkanf' => '開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持',
@@ -3701,6 +3746,7 @@ extension on TranslationsZhTw {
 			'setting.aboutPage.l1angyun' => '開發：空閒教室即時顯示、課表背景模糊、課表佈局與螢幕圓角適配；修復校園網資料顯示',
 			'setting.aboutPage.littlestejan' => '開發：校園網驗證碼重新整理及驗證碼輸入對話框優化',
 			'setting.aboutPage.sixteenforever' => '開發：HarmonyOS 移植',
+			'setting.aboutPage.watercoldLin0s' => '開發：新增 Android 莫奈動態取色支援',
 			'setting.editor.save' => '儲存',
 			'setting.editor.apply' => '套用',
 			'setting.editor.passwordSet' => '已設定',
@@ -3776,10 +3822,10 @@ extension on TranslationsZhTw {
 			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '邊框不透明度: ${value}',
 			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classSwiftExplain' => '正數錯後開學日期 負數提前開學日期',
-			'sponsorship.title' => '歡迎使用 XDYou 的鴻蒙版本',
+			'sponsorship.title' => '感謝西電鏡像站提供校內下載加速服務',
 			'sponsorship.dialogTitle' => '詳細資訊',
-			'sponsorship.dialogContent' => '25 級學生 SixTeenForever 使用 AI 技術將本程式移植到鴻蒙系統，基本上就是重新編譯了一遍。似乎還新增了一個原生小工具，但我沒有看過原始碼，所以也不清楚。如果他公開原始碼，預計接下來會由我接手維護一段時間。\n\n注意：由於上架限制，部分功能不得不移除。\n\n另外，本程式的彩蛋是某個抱枕。\n\nBenderBlog Rodriguez 4/10/2026',
-			'sponsorship.button' => '華為應用程式商店',
+			'sponsorship.dialogContent' => '感謝西安電子科技大學開放原始碼軟體鏡像站提供校內下載加速服務！\n\n鏡像站目前收錄了絕大多數常用的軟體套件庫，包括 Arch Linux、CentOS、Ubuntu 等，下載速度也很快，歡迎大家使用！\n\n這個版本的名稱「Pingu」是我在小紅書上向本程式的使用者徵求建議後取的。感謝各位小紅書使用者的支持，我也從中學到了很多。\n\n祝大家期末考試順利！\n\nBenderBlog Rodriguez 18/12/2026',
+			'sponsorship.button' => '前往鏡像站',
 			'sport.title' => '體育查詢',
 			'sport.classInfo' => '課程信息',
 			'sport.emptyClassInfo' => '未查詢到課程信息',

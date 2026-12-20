@@ -5,11 +5,12 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:watermeter/generated/translations.g.dart';
 
-const String urlOthers = "https://www.bilibili.com/video/BV1tW411n7eW";
+const String urlPingu = "https://www.bilibili.com/bangumi/play/ss45814";
 
-const String urlApple = "https://www.bilibili.com/video/BV1Dt411Y7a5";
+const String urlAnotherPenguin =
+    "https://www.bilibili.com/video/BV1qx411N7LM/?p=21";
 
-const String urlAll = "https://www.bilibili.com/video/BV1z57n6NETg?t=1094.5";
+const String urlSavePenguin = "https://pingus.github.io/index.html";
 
 enum LinkName { homepage, code }
 
@@ -246,6 +247,12 @@ final List<Developer> getDevelopers = [
     "https://github.com/MrBrilliant2046",
   ),
   Developer(
+    "muhan-ad",
+    "https://avatars.githubusercontent.com/u/244671870",
+    (t) => t.setting.aboutPage.muhan,
+    "https://github.com/muhan-ad",
+  ),
+  Developer(
     "NanCunChild",
     "https://avatars.githubusercontent.com/u/85873278?v=4",
     (t) => t.setting.aboutPage.nancunchild,
@@ -298,6 +305,12 @@ final List<Developer> getDevelopers = [
     "https://avatars.githubusercontent.com/u/47203031",
     (t) => t.setting.aboutPage.stalomeow,
     "https://stalomeow.com",
+  ),
+  Developer(
+    "watercold-Lin0s",
+    "https://avatars.githubusercontent.com/u/309397780",
+    (t) => t.setting.aboutPage.watercoldLin0s,
+    "https://github.com/watercold-Lin0s",
   ),
   Developer(
     "xeonds",

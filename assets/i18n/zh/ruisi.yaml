@@ -12,6 +12,12 @@ common:
   logout: 退出登录
   logged_out: 已退出登录
   submit: 提交
+  upload_image: 上传图片
+  image_file_type: 仅支持 JPG、JPEG、PNG 格式的图片
+  image_upload_hint: '文件大小不限；可用扩展名：jpg、jpeg、png'
+  image_upload_not_supported: 当前板块暂不支持上传图片
+  image_read_failed: 读取图片失败
+  image_upload_failed: '图片上传失败：{error}'
 about:
   title: 关于
   app_name: 睿思
@@ -66,6 +72,16 @@ login:
   password_hint: 请输入密码
   captcha: 验证码
   captcha_hint: 请输入验证码
+  captcha_unavailable: 验证码不可用
+  captcha_load_failed: 验证码加载失败
+  page_unavailable: 无法访问登录页面
+  form_parse_failed: 无法解析登录表单
+  request_failed: 登录请求失败
+  captcha_incorrect: 验证码填写错误
+  credentials_incorrect: 账号或密码错误
+  credentials_incorrect_with_attempts: 登录失败，您还可以尝试 {count} 次
+  too_many_attempts: 密码错误次数过多
+  login_failed: 登录失败
   back: 返回
   reset_login_state: 重置登录状态
   reset_confirm_title: 确认重置
@@ -125,6 +141,9 @@ search:
   hint: 搜索帖子...
   input_hint: 输入关键词搜索
   no_results: 无搜索结果
+  history_title: 搜索历史
+  clear_all: 全部清除
+  delete_tooltip: 删除这条记录
 settings:
   title: 设置
   section_proxy: 代理

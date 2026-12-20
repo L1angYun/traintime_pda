@@ -3,12 +3,13 @@
 // SPDX-License-Identifier: MPL-2.0
 
 import 'dart:io';
-import 'dart:math';
 
 import 'package:m3e_core/m3e_core.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import 'package:watermeter/generated/translations.g.dart';
+import 'package:watermeter/model/about_page.dart';
 import 'package:watermeter/page/public_widget/app_icon.dart';
 import 'package:watermeter/page/public_widget/setting/setting_section_scaffold.dart';
 import 'package:watermeter/page/public_widget/setting/setting_segmented_list.dart';
@@ -16,7 +17,6 @@ import 'package:watermeter/page/setting/about_page/about_app_header.dart';
 import 'package:watermeter/page/setting/about_page/about_contributors_section.dart';
 import 'package:watermeter/page/setting/about_page/film_component.dart';
 import 'package:watermeter/page/setting/settings_category_page.dart';
-import 'package:watermeter/repository/logger.dart';
 import 'package:watermeter/repository/preference.dart' as preference;
 
 class AboutPage extends StatefulWidget {
@@ -28,9 +28,6 @@ class AboutPage extends StatefulWidget {
 
 class _AboutPageState extends State<AboutPage> {
   bool _eggVisible = false;
-
-  final List<String> emoji = ["😨", "😭", "😋", "😡", "🤔", "🤣", "🥹"];
-  final Random random = Random();
 
   @override
   Widget build(BuildContext context) {
@@ -119,24 +116,63 @@ class _AboutPageState extends State<AboutPage> {
                 header: const ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: Icon(Icons.movie_outlined),
-                  title: Text('Noel herself is miracle'),
+                  title: Text('Noot Noot!'),
                 ),
                 children: [
                   FilmComponent(
-                    description: [
-                      "呜哇～",
-                      "哇，好可爱啊",
-                      "诺艾尔不是在等待奇迹——她本身就是七年前那个愿望留下的奇迹",
+                    description: const [
+                      "Pingu雪地登基",
+                      "Pingu正在操控半部电台",
+                      "Noot Noot!",
+                      "雪地豌豆射手，准备开火！",
+                      "企鹅与海豹向你问好～",
+                      "微笑雪猫，治愈冬日～",
+                      "害羞的腮红大雪人",
+                      "雪中撑伞的神秘雪女",
+                      "雪人也要来一根？",
                     ],
-                    pics: List.generate(3, (i) => "assets/art/noel_$i.jpg"),
+                    pics: List.generate(9, (i) => "assets/art/pingu_$i.jpg"),
                     remainingWidget: [
-                      M3ETextButton(
-                        child: Text("按下本按钮以进行迫害操作"),
-                        onPressed: () {
-                          log.info(
-                            "你迫害了 Lolicon 一次，${emoji[random.nextInt(emoji.length)]}",
-                          );
-                        },
+                      Padding(
+                        padding: const EdgeInsets.only(top: 4),
+                        child: Column(
+                          children: [
+                            Row(
+                              spacing: 8,
+                              children: [
+                                Expanded(
+                                  child: M3EButton(
+                                    style: M3EButtonStyle.tonal,
+                                    onPressed: () => launchUrl(
+                                      Uri.parse(urlPingu),
+                                      mode: LaunchMode.externalApplication,
+                                    ),
+                                    child: const Text('Pingu Family'),
+                                  ),
+                                ),
+                                Expanded(
+                                  child: M3EButton(
+                                    style: M3EButtonStyle.tonal,
+                                    onPressed: () => launchUrl(
+                                      Uri.parse(urlAnotherPenguin),
+                                      mode: LaunchMode.externalApplication,
+                                    ),
+                                    child: const Text('Penguin Squad'),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                      SizedBox(height: 8),
+                      M3EButton(
+                        style: M3EButtonStyle.tonal,
+                        onPressed: () => launchUrl(
+                          Uri.parse(urlSavePenguin),
+                          mode: LaunchMode.externalApplication,
+                        ),
+                        child: const Text('Save Pingus!'),
                       ),
                     ],
                   ),

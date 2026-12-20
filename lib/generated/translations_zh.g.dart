@@ -2004,17 +2004,17 @@ class Translations$sponsorship$zh {
 
 	// Translations
 
-	/// zh: '欢迎使用 XDYou 的鸿蒙版本'
-	String get title => '欢迎使用 XDYou 的鸿蒙版本';
+	/// zh: '感谢西电镜像站的校内下载加速支持'
+	String get title => '感谢西电镜像站的校内下载加速支持';
 
 	/// zh: '详细信息'
 	String get dialogTitle => '详细信息';
 
-	/// zh: '25级学生SixTeenForever使用AI技术将我程序移植到了鸿蒙系统，基本上就是使用本程序的代码，把我程序重新编译了一遍。好像是添加了一个原生小组件，但是我没看到源代码，所以我也不清楚。如果他公开了源代码，预计接下来的维护由我接手一段时间。 注意：由于上架限制，部分功能被迫移除。 另外，本程序彩蛋是某个抱枕。 BenderBlog Rodriguez 4/10/2026'
-	String get dialogContent => '25级学生SixTeenForever使用AI技术将我程序移植到了鸿蒙系统，基本上就是使用本程序的代码，把我程序重新编译了一遍。好像是添加了一个原生小组件，但是我没看到源代码，所以我也不清楚。如果他公开了源代码，预计接下来的维护由我接手一段时间。\n\n注意：由于上架限制，部分功能被迫移除。\n\n另外，本程序彩蛋是某个抱枕。\n\nBenderBlog Rodriguez 4/10/2026';
+	/// zh: '感谢西安电子科技大学开源软件镜像站的校内下载加速支持！ 本镜像目前镜像了绝大多数常用的软件源，比如 Archlinux、CentOS、Ubuntu 等，同时速度很快，欢迎各位用户使用！ 本版本 Pingu 名称是我问本程序小红书用户问到的，感谢各位小红书用户支持，我也从中学到了很多。 祝各位用户期末考试顺利！ BenderBlog Rodriguez 18/12/2026'
+	String get dialogContent => '感谢西安电子科技大学开源软件镜像站的校内下载加速支持！\n\n本镜像目前镜像了绝大多数常用的软件源，比如 Archlinux、CentOS、Ubuntu 等，同时速度很快，欢迎各位用户使用！\n\n本版本 Pingu 名称是我问本程序小红书用户问到的，感谢各位小红书用户支持，我也从中学到了很多。\n\n祝各位用户期末考试顺利！\n\nBenderBlog Rodriguez 18/12/2026';
 
-	/// zh: '华为应用商店网址'
-	String get button => '华为应用商店网址';
+	/// zh: '镜像站访问'
+	String get button => '镜像站访问';
 }
 
 // Path: sport
@@ -3506,6 +3506,24 @@ class Translations$ruisi$common$zh {
 
 	/// zh: '提交'
 	String get submit => '提交';
+
+	/// zh: '上传图片'
+	String get uploadImage => '上传图片';
+
+	/// zh: '仅支持 JPG、JPEG、PNG 格式的图片'
+	String get imageFileType => '仅支持 JPG、JPEG、PNG 格式的图片';
+
+	/// zh: '文件大小不限；可用扩展名：jpg、jpeg、png'
+	String get imageUploadHint => '文件大小不限；可用扩展名：jpg、jpeg、png';
+
+	/// zh: '当前板块暂不支持上传图片'
+	String get imageUploadNotSupported => '当前板块暂不支持上传图片';
+
+	/// zh: '读取图片失败'
+	String get imageReadFailed => '读取图片失败';
+
+	/// zh: '图片上传失败：{error}'
+	String imageUploadFailed({required Object error}) => '图片上传失败：${error}';
 }
 
 // Path: ruisi.about
@@ -3650,6 +3668,36 @@ class Translations$ruisi$login$zh {
 
 	/// zh: '请输入验证码'
 	String get captchaHint => '请输入验证码';
+
+	/// zh: '验证码不可用'
+	String get captchaUnavailable => '验证码不可用';
+
+	/// zh: '验证码加载失败'
+	String get captchaLoadFailed => '验证码加载失败';
+
+	/// zh: '无法访问登录页面'
+	String get pageUnavailable => '无法访问登录页面';
+
+	/// zh: '无法解析登录表单'
+	String get formParseFailed => '无法解析登录表单';
+
+	/// zh: '登录请求失败'
+	String get requestFailed => '登录请求失败';
+
+	/// zh: '验证码填写错误'
+	String get captchaIncorrect => '验证码填写错误';
+
+	/// zh: '账号或密码错误'
+	String get credentialsIncorrect => '账号或密码错误';
+
+	/// zh: '登录失败，您还可以尝试 {count} 次'
+	String credentialsIncorrectWithAttempts({required Object count}) => '登录失败，您还可以尝试 ${count} 次';
+
+	/// zh: '密码错误次数过多'
+	String get tooManyAttempts => '密码错误次数过多';
+
+	/// zh: '登录失败'
+	String get loginFailed => '登录失败';
 
 	/// zh: '返回'
 	String get back => '返回';
@@ -3826,6 +3874,15 @@ class Translations$ruisi$search$zh {
 
 	/// zh: '无搜索结果'
 	String get noResults => '无搜索结果';
+
+	/// zh: '搜索历史'
+	String get historyTitle => '搜索历史';
+
+	/// zh: '全部清除'
+	String get clearAll => '全部清除';
+
+	/// zh: '删除这条记录'
+	String get deleteTooltip => '删除这条记录';
 }
 
 // Path: ruisi.settings
@@ -4351,6 +4408,9 @@ class Translations$setting$changeColorDialog$zh {
 
 	/// zh: '樱花粉'
 	String get pink => '樱花粉';
+
+	/// zh: '动态取色'
+	String get dynamic => '动态取色';
 }
 
 // Path: setting.changeBrightnessDialog
@@ -4589,6 +4649,9 @@ class Translations$setting$updateDialog$zh {
 	/// zh: '下载安装包'
 	String get downloadApk => '下载安装包';
 
+	/// zh: '校内镜像下载'
+	String get downloadApkInSchool => '校内镜像下载';
+
 	/// zh: '去 Git Release'
 	String get githubRelease => '去 Git Release';
 
@@ -4712,6 +4775,9 @@ class Translations$setting$aboutPage$zh {
 	/// zh: '开发：校园通知查询'
 	String get lumdust => '开发：校园通知查询';
 
+	/// zh: '开发：优化课表高度，尽量完整显示全天课程'
+	String get muhan => '开发：优化课表高度，尽量完整显示全天课程';
+
 	/// zh: '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译'
 	String get mrbrilliant2046 => '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译';
 
@@ -4804,6 +4870,9 @@ class Translations$setting$aboutPage$zh {
 
 	/// zh: '开发：HarmonyOS 移植'
 	String get sixteenforever => '开发：HarmonyOS 移植';
+
+	/// zh: '开发：增加 Android 莫奈动态取色支持'
+	String get watercoldLin0s => '开发：增加 Android 莫奈动态取色支持';
 }
 
 // Path: setting.editor
@@ -5942,6 +6011,12 @@ extension on Translations {
 			'ruisi.common.logout' => '退出登录',
 			'ruisi.common.loggedOut' => '已退出登录',
 			'ruisi.common.submit' => '提交',
+			'ruisi.common.uploadImage' => '上传图片',
+			'ruisi.common.imageFileType' => '仅支持 JPG、JPEG、PNG 格式的图片',
+			'ruisi.common.imageUploadHint' => '文件大小不限；可用扩展名：jpg、jpeg、png',
+			'ruisi.common.imageUploadNotSupported' => '当前板块暂不支持上传图片',
+			'ruisi.common.imageReadFailed' => '读取图片失败',
+			'ruisi.common.imageUploadFailed' => ({required Object error}) => '图片上传失败：${error}',
 			'ruisi.about.title' => '关于',
 			'ruisi.about.appName' => '睿思',
 			'ruisi.about.subtitle' => '西安电子科技大学校园论坛客户端',
@@ -5981,6 +6056,16 @@ extension on Translations {
 			'ruisi.login.passwordHint' => '请输入密码',
 			'ruisi.login.captcha' => '验证码',
 			'ruisi.login.captchaHint' => '请输入验证码',
+			'ruisi.login.captchaUnavailable' => '验证码不可用',
+			'ruisi.login.captchaLoadFailed' => '验证码加载失败',
+			'ruisi.login.pageUnavailable' => '无法访问登录页面',
+			'ruisi.login.formParseFailed' => '无法解析登录表单',
+			'ruisi.login.requestFailed' => '登录请求失败',
+			'ruisi.login.captchaIncorrect' => '验证码填写错误',
+			'ruisi.login.credentialsIncorrect' => '账号或密码错误',
+			'ruisi.login.credentialsIncorrectWithAttempts' => ({required Object count}) => '登录失败，您还可以尝试 ${count} 次',
+			'ruisi.login.tooManyAttempts' => '密码错误次数过多',
+			'ruisi.login.loginFailed' => '登录失败',
 			'ruisi.login.back' => '返回',
 			'ruisi.login.resetLoginState' => '重置登录状态',
 			'ruisi.login.resetConfirmTitle' => '确认重置',
@@ -6032,6 +6117,9 @@ extension on Translations {
 			'ruisi.search.hint' => '搜索帖子...',
 			'ruisi.search.inputHint' => '输入关键词搜索',
 			'ruisi.search.noResults' => '无搜索结果',
+			'ruisi.search.historyTitle' => '搜索历史',
+			'ruisi.search.clearAll' => '全部清除',
+			'ruisi.search.deleteTooltip' => '删除这条记录',
 			'ruisi.settings.title' => '设置',
 			'ruisi.settings.sectionProxy' => '代理',
 			'ruisi.settings.proxyEnable' => '启用代理',
@@ -6244,6 +6332,8 @@ extension on Translations {
 			'setting.clearUserClassTitle' => '确认对话框',
 			'setting.clearUserClassContent' => '是否要清除所有用户添加课程？这个功能对从学校获取的日程没有影响。',
 			'setting.clearUserClassClear' => '已经清除完毕',
+			_ => null,
+		} ?? switch (path) {
 			'setting.classRefresh' => '强制刷新课表',
 			'setting.classRefreshTitle' => '确认对话框',
 			'setting.classRefreshContent' => '是否要强制刷新课表？同意后，将会从学校一站式后端重新获取课表，耗时会比较久。',
@@ -6263,14 +6353,13 @@ extension on Translations {
 			'setting.needCloseDialog.title' => '请关闭应用',
 			'setting.needCloseDialog.content' => '因为技术限制，用户需要自行关闭窗口，然后重新打开应用。',
 			'setting.changeColorDialog.title' => '颜色设置',
-			_ => null,
-		} ?? switch (path) {
 			'setting.changeColorDialog.kDefault' => '默认颜色',
 			'setting.changeColorDialog.blue' => '聪明蓝',
 			'setting.changeColorDialog.deepPurple' => '基佬紫',
 			'setting.changeColorDialog.green' => '春风绿',
 			'setting.changeColorDialog.orange' => '明日香橙',
 			'setting.changeColorDialog.pink' => '樱花粉',
+			'setting.changeColorDialog.dynamic' => '动态取色',
 			'setting.changeBrightnessDialog.title' => '亮度设置',
 			'setting.changeBrightnessDialog.followSetting' => '跟随系统',
 			'setting.changeBrightnessDialog.dayMode' => '浅色',
@@ -6339,6 +6428,7 @@ extension on Translations {
 			'setting.updateDialog.notNow' => '暂不更新',
 			'setting.updateDialog.appStore' => 'App Store 更新',
 			'setting.updateDialog.downloadApk' => '下载安装包',
+			'setting.updateDialog.downloadApkInSchool' => '校内镜像下载',
 			'setting.updateDialog.githubRelease' => '去 Git Release',
 			'setting.updateDialog.newContent' => ({required Object code}) => '版本号 ${code} 新增内容：\n',
 			'setting.localizationDialog.title' => '修改语言',
@@ -6378,6 +6468,7 @@ extension on Translations {
 			'setting.aboutPage.lqsyH' => '支持：推文宣传图片制作',
 			'setting.aboutPage.lsy223622' => '设计：iOS 和 Android 图标 / 支持：冠名 XDYou',
 			'setting.aboutPage.lumdust' => '开发：校园通知查询',
+			'setting.aboutPage.muhan' => '开发：优化课表高度，尽量完整显示全天课程',
 			'setting.aboutPage.mrbrilliant2046' => '支持：提供网络服务使用说明文档 / 国际化：优化英语翻译',
 			'setting.aboutPage.nancunchild' => '开发：图书馆搜索功能 / 国际化：优化英语翻译',
 			'setting.aboutPage.nkanf' => '开发：课程表时间进度展示（初版方案） / 支持：MacOS 构建支持',
@@ -6409,6 +6500,7 @@ extension on Translations {
 			'setting.aboutPage.l1angyun' => '开发：空闲教室实时显示、课表背景模糊、课表布局与屏幕圆角适配；修复校园网数据展示',
 			'setting.aboutPage.littlestejan' => '开发：校园网验证码刷新及验证码输入对话框优化',
 			'setting.aboutPage.sixteenforever' => '开发：HarmonyOS 移植',
+			'setting.aboutPage.watercoldLin0s' => '开发：增加 Android 莫奈动态取色支持',
 			'setting.editor.save' => '保存',
 			'setting.editor.apply' => '应用',
 			'setting.editor.passwordSet' => '已设置',
@@ -6484,10 +6576,10 @@ extension on Translations {
 			'setting.classTableStylePage.completedBorderAlpha' => ({required Object value}) => '边框不透明度: ${value}',
 			'setting.classTableStylePage.completedInnerAlpha' => ({required Object value}) => '底色不透明度: ${value}',
 			'setting.classSwiftExplain' => '正数错后开学日期 负数提前开学日期',
-			'sponsorship.title' => '欢迎使用 XDYou 的鸿蒙版本',
+			'sponsorship.title' => '感谢西电镜像站的校内下载加速支持',
 			'sponsorship.dialogTitle' => '详细信息',
-			'sponsorship.dialogContent' => '25级学生SixTeenForever使用AI技术将我程序移植到了鸿蒙系统，基本上就是使用本程序的代码，把我程序重新编译了一遍。好像是添加了一个原生小组件，但是我没看到源代码，所以我也不清楚。如果他公开了源代码，预计接下来的维护由我接手一段时间。\n\n注意：由于上架限制，部分功能被迫移除。\n\n另外，本程序彩蛋是某个抱枕。\n\nBenderBlog Rodriguez 4/10/2026',
-			'sponsorship.button' => '华为应用商店网址',
+			'sponsorship.dialogContent' => '感谢西安电子科技大学开源软件镜像站的校内下载加速支持！\n\n本镜像目前镜像了绝大多数常用的软件源，比如 Archlinux、CentOS、Ubuntu 等，同时速度很快，欢迎各位用户使用！\n\n本版本 Pingu 名称是我问本程序小红书用户问到的，感谢各位小红书用户支持，我也从中学到了很多。\n\n祝各位用户期末考试顺利！\n\nBenderBlog Rodriguez 18/12/2026',
+			'sponsorship.button' => '镜像站访问',
 			'sport.title' => '体育查询',
 			'sport.classInfo' => '课程信息',
 			'sport.emptyClassInfo' => '未查询到课程信息',

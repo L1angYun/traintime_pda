@@ -1,7 +1,7 @@
 name: watermeter
 description: Another personal data assistant for XDU.
 publish_to: "none"
-version: 1.6.8+52
+version: 1.6.10+54
 
 environment:
   sdk: ^3.8.0
@@ -38,6 +38,7 @@ dependencies:
   m3e_core: ^1.1.4
   cupertino_ui: ^1.1.0
   flex_color_scheme: ^9.0.0
+  dynamic_color: ^2.1.0
   # Others
   url_launcher: ^6.1.6
   time: ^2.1.5
@@ -125,9 +126,15 @@ flutter:
     - assets/art/pda_girl_default.webp
     # - assets/art/pda_girl_singing.png
     - assets/art/pda_girl_reading.webp
-    - assets/art/noel_0.jpg
-    - assets/art/noel_1.jpg
-    - assets/art/noel_2.jpg
+    - assets/art/pingu_0.jpg
+    - assets/art/pingu_1.jpg
+    - assets/art/pingu_2.jpg
+    - assets/art/pingu_3.jpg
+    - assets/art/pingu_4.jpg
+    - assets/art/pingu_5.jpg
+    - assets/art/pingu_6.jpg
+    - assets/art/pingu_7.jpg
+    - assets/art/pingu_8.jpg
     # - assets/art/Fxemoji_u1F4BE_Kazami_Yuka.png
     # - assets/art/anan_christmas.png
     # - assets/art/Sakura_and_Tomoyo_Kimono.jpg

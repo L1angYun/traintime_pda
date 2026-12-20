@@ -150,6 +150,7 @@ change_color_dialog:
   green: 春風綠
   orange: 明日香橙
   pink: 櫻花粉
+  dynamic: 動態取色
 change_brightness_dialog:
   title: 亮度設置
   follow_setting: 跟隨系統
@@ -223,6 +224,7 @@ update_dialog:
   not_now: 暫不更新
   app_store: App Store 更新
   download_apk: 下載安裝包
+  download_apk_in_school: 校內鏡像下載
   github_release: 去 Git Release
   new_content: '版本號 {code} 新增內容：
 
@@ -266,6 +268,7 @@ about_page:
   lqsy-h: 支持：推文宣傳圖片製作
   lsy223622: 設計：iOS 和 Android 圖標 / 支持：冠名 XDYou
   lumdust: 開發：校園通知查詢
+  muhan: 開發：優化課表高度，盡量完整顯示全天課程
   mrbrilliant2046: 支持：提供網絡服務使用說明文檔 / 國際化：優化英語翻譯
   nancunchild: 開發：圖書館搜索功能 / 國際化：優化英語翻譯
   nkanf: 開發：課程表時間進度展示（初版方案） / 支持：MacOS 構建支持
@@ -303,6 +306,7 @@ about_page:
   l1angyun: 開發：空閒教室即時顯示、課表背景模糊、課表佈局與螢幕圓角適配；修復校園網資料顯示
   littlestejan: 開發：校園網驗證碼重新整理及驗證碼輸入對話框優化
   sixteenforever: 開發：HarmonyOS 移植
+  watercold_lin0s: 開發：新增 Android 莫奈動態取色支援
 editor:
   save: 儲存
   apply: 套用
